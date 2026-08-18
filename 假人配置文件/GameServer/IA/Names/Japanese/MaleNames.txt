@@ -1,0 +1,15 @@
+; Japanese Male Names (Romaji)
+; One name per line
+
+そら
+りく
+ゆう
+けん
+そう
+りん
+じん
+とう
+しん
+げん
+らい
+あき

@@ -1,0 +1,34 @@
+; German Male Names
+; One name per line
+
+Hans
+Karl
+Paul
+Kurt
+Otto
+Ernst
+Heinz
+Franz
+Klaus
+Horst
+Jürge
+Bernd
+Helge
+Gerd
+Wolf
+Uwe
+Olaf
+Dirk
+Lars
+Erik
+Finn
+Nils
+Ingo
+Ralf
+Lutz
+Rolf
+Rene
+Emil
+Arne
+Fred
+Hugo

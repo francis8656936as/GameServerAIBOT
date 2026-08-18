@@ -1,0 +1,11 @@
+# MuServer Update Manifest
+[Update1]
+FileName=Item.txt
+Version=19.0.0
+DownloadUrl=https://creadormu.com/mualfa/updates/Item_19.0.1.txt
+FileHash=
+FileSize=515809
+FileType=0
+TargetPath=..\Data\Item\Item.txt
+Description=Fixed: Items.txt (All items working fine)
+Required=1

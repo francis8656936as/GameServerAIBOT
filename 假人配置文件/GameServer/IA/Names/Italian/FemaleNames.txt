@@ -1,0 +1,27 @@
+; Spanish Female Names
+; One name per line
+; Lines starting with ; or # are comments
+
+Maria
+Anna
+Laura
+Sara
+Paola
+Carla
+Elena
+Rosa
+Lucia
+Marta
+Lidia
+Diana
+Rita
+Gina
+Vera
+Ada
+Lara
+Giada
+Nadia
+Alice
+Luisa
+Elisa
+Sofia

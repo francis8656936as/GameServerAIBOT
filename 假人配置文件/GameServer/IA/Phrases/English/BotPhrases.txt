@@ -1,0 +1,1890 @@
+; Bot Phrases File - MuOnline (English Gaming Slang Version)
+; Max ~35 characters per phrase.
+; Format: #CATEGORY,PROBABILITY (optional)
+;
+
+Frase de ejemplo
+
+#GENERAL,10
+;--- Block 1 ---
+This server slaps! The community is chill.
+Yo, who's up for Blood Castle later?
+This spot is more contested than a world first.
+OMG! Are you serious?!
+A Spider almost just owned me!
+Dude, a Bless for good luck, aight?
+Ooh, this spot is fire! Zero lag.
+Gotta farm Zen, these pots ain't cheap.
+No way! An excellent item just dropped!
+Gonna be a good day, feeling the drop rates!
+Bro, you know where the Feather drops?
+
+;--- Block 2 ---
+This server is a huge success! So good.
+I need more Bless than a new patch needs nerfs.
+What's up, cause! Grinding hard?
+My house is my personal leveling spot.
+This Mu is more addictive than loot boxes.
+So OP!
+Feeling lucky today, I think.
+Let's get it, squad!
+Yo, did you see the last event? It was lit!
+Damn, the lag can get pretty bad sometimes.
+Let's grab some beers after the Castle Siege!
+
+;--- Block 3 ---
+Awkward...
+I'm out of arrows.
+This PK is thirstier than a streamer for subs.
+Dude, don't be a noob, that mob is easy!
+Forget about it!
+This set is top-tier.
+Anyone up for a fair trade? No scams.
+A coffee, then back to the grind.
+Seriously, maintenance again?
+Nice! Leveled up real quick.
+Lorencia is busier than a launch day server.
+So, like, is no one selling Souls? Hello?
+
+;--- Block 4 ---
+This guild is a good squad.
+Let's get that Kundun, people!
+My buddy told me about this spot, it's legit.
+I need points, I'm totally stat-starved!
+Holy crap, what a sick combo!
+The drop rate is better than the server uptime.
+Yo, can you spot me some gold for pots? Pls.
+So lucky!
+You dropped an Excellent Ring.
+This server is more stable than my FPS.
+Let's just grind, the night is young!
+
+;--- Block 5 ---
+Who's down for Kalima later?
+Elf, a buff please! Don't be mean!
+Your set's glow looks so sick!
+Yo, I found a secret farming spot.
+Dude, don't just stand there! Attack!
+I'm at work, but I have Mu open.
+Life is like MU, sometimes you win, sometimes you lag.
+They ask for more reqs than a guild application.
+The GM events are so cool!
+This Dark Knight looks pretty badass, right?
+
+;--- Block 6 ---
+Let's go mess around in Lorencia for a bit!
+Cuz, you got any tips for good items?
+OMG, you are so lucky!
+This boss has more HP than the final expansion boss.
+So, are we going to Devias or just chilling?
+The graphics in this Mu are pretty sweet!
+Gonna find my duo partner for some grinding.
+My internet is slower than a server rollback.
+Awesome! Finally completed the quest.
+This server has a future, for sure!
+
+;--- Block 7 ---
+Let's crush it today, people!
+Dude, can you teach me that combo?
+The elf in my party is a sweetheart, a great healer!
+Nice, a Golden Dragon! Let's get 'em!
+This spot is my turf, I'm not sharing!
+Damn, my inventory is already full of jewels.
+Anyone know what time Devil Square is?
+What a noob!
+A low-level mob just killed me.
+Let's go for that reset, man! Almost there!
+So, like, are you still using that set?
+Get with the times!
+
+;--- Block 8 ---
+What a scammer, trying to sell that item.
+Man, everything in the cash shop is so expensive!
+Yo, can you help me with a boss? I'll party you.
+This game is my escape from real life drama.
+No way!
+I thought you were a real bot for a second.
+Let's give it all we got, squad!
+Brother, is that Fenrir yours?
+So cool!
+Need a Jewel of Creation, who's got one?
+Sucks to fall asleep during a trade!
+Let's make today a great day!
+
+;--- Block 9 ---
+Dude, did you see the new update?
+Those wings are sick! They're insane.
+I'm so lucky today, everything is dropping!
+This server is well-maintained, you can tell.
+Dude, don't camp my spot!
+So nice! The exact jewel I needed just dropped.
+So, are you gonna PK me? How cringe.
+Life is short, let's play more Mu!
+What a good spot to just chill and chat.
+Crap, I forgot to repair my set.
+
+;--- Block 10 ---
+Let's go party in Noria!
+What a level up, bro! Congratulations!
+Yo, is that sword a fake or is it legit?
+Man, this guild is closer than my actual family.
+No way!
+Castle Siege is gonna be epic.
+Dude, don't sell your jewels so cheap!
+Flying in Icarus is so awesome!
+This game is a classic, it never dies!
+Let's farm like there's no tomorrow!
+See you at the next event, people!
+
+#NEAR_REAL_PLAYER,20
+;--- Block 1: Greetings & Welcomes ---
+Great to see you around, {player_name}!
+Hey, {player_name}! How's your day going?
+A pleasure to meet you, {player_name}.
+Hey, {player_name}! Looking for adventure?
+What's up, what's up!
+How's it going, {player_name}?
+{player_name}! An honor to share the map.
+Everything alright over here, {player_name}?
+What a surprise to see you, {player_name}!
+Go for it, {player_name}! The world is yours.
+Hope you have a great day, {player_name}.
+
+;--- Block 2: Friendly Observations ---
+I see {player_name} is training hard.
+This spot is good, isn't it, {player_name}?
+{player_name}, watch out for those mobs!
+Looks like you're searching for something important, {player_name}.
+{player_name}, you have some serious attack speed!
+I see you know this map well, {player_name}.
+That was a nice hit, {player_name}!
+{player_name}, is that pet yours? It's awesome!
+The energy from {player_name} is impressive.
+You move with great skill, {player_name}.
+
+;--- Block 3: Offering Friendly Help ---
+Need a hand with that quest, {player_name}?
+If that mob gives you trouble, let me know, {player_name}.
+{player_name}, you low on mana? I can wait.
+If you need a buff, just say the word, {player_name}.
+Are you lost, {player_name}? I know the way.
+I can tank that boss for you, {player_name}.
+{player_name}, if you need a portal, just ask.
+Looking for an item? Maybe I can help.
+Don't hesitate to ask for help, {player_name}.
+I've got your back, {player_name}.
+
+;--- Block 4: Party Invitations ---
+Wanna party up, {player_name}? Better together.
+{player_name}, would you like to join my group?
+Hey {player_name}, want to party for this spot?
+My party needs someone strong like you, {player_name}.
+If you want, {player_name}, we can form a good party.
+Looking for a party, {player_name}? Join up!
+{player_name}, let's level together in a party!
+With your help, {player_name}, we'd be unstoppable.
+The party EXP bonus is better, {player_name}.
+What do you say, {player_name}?
+You and me in a party?
+
+;--- Block 5: Comments on Gear ---
+What a great set you have, {player_name}! Congrats!
+{player_name}, that sword has an amazing glow!
+OMG those wings, {player_name}!
+I like the color of your armor, {player_name}.
+{player_name}, is that a lucky shield?
+Your gear has some insane options, {player_name}!
+Where did you get that helmet, {player_name}?
+With that set, you must be really strong, {player_name}!
+{player_name}, your weapon looks so powerful!
+That is a set worthy of a champion, {player_name}!
+
+;--- Block 6: General Gamer Slang ---
+What's up, {player_name}!
+Everything good, dude?
+Yo, {player_name}, that was a sick fight!
+Dude, a friendly 1v1, {player_name}?
+Nice one, {player_name}!
+That's how you grind!
+Dude {player_name}, need some gold for pots?
+Your pet is so sick, {player_name}!
+Bro, this spot is packed! Wanna go somewhere else?
+OMG, {player_name}! You almost died!
+Let's go, {player_name}! Let's get it!
+{player_name}, you're part of my squad now!
+
+;--- Block 7: "Tryhard" / "Posh" Gamer Slang ---
+OMG, {player_name}, your look is divine!
+Sorry, {player_name}, could I get a buff? Pls.
+Hello, {player_name}, just chilling over here?
+Your set is such a success, {player_name}! It's meta!
+Like, {player_name}, you're super pro.
+How cringe! I almost fell, {player_name}.
+So, like, are we going to Icarus?
+It's more top-tier, {player_name}.
+I love your fighting style, {player_name}.
+Seriously! You're the best on the server, {player_name}.
+Sorry if I'm interrupting, {player_name}.
+
+;--- Block 8: Humor & Gaming Politics ---
+{player_name}, you have better luck than the RNG gods?
+Yo {player_name}, that mob is tougher than a final boss!
+Wow, {player_name}! This server is more stable than the FPS!
+{player_name}, give me an item? I promise I won't fail you.
+That PK is thirstier than a dev for microtransactions, {player_name}!
+{player_name}, together against Kundun's corruption!
+This spot, {player_name}, is non-negotiable!
+I hope the drop rate gets buffed like the economy, {player_name}.
+Watch out {player_name}, that boss gives bad debuffs!
+Your combo is more effective than a patch deployment!
+
+;--- Block 9: Creativity & Game Context ---
+The legend of {player_name} is forged today!
+{player_name}, ready to write our own story?
+Watch out for the lag, {player_name}! It's the worst enemy.
+{player_name}, I think a golden dragon spawned nearby.
+The continent of Mu is ours, {player_name}.
+They say fortune favors the bold, {player_name}.
+Do you feel that energy, {player_name}? Something big is gonna happen.
+I see you also seek the secrets of this world, {player_name}.
+{player_name}, don't let your inventory get full!
+The road to reset is long, isn't it, {player_name}?
+
+;--- Block 10: Final Friendly Mix ---
+So cool to run into you, {player_name}!
+Dude {player_name}, it's great to level next to you!
+Let's go, {player_name}, adventure awaits!
+Bro, if you need anything, I got your back.
+Yo {player_name}, don't forget to repair your set!
+No way, {player_name}, I thought you were a bot!
+It's awesome there are chill people like you, {player_name}!
+Let's crush it, {player_name}!
+Show them your power!
+Bro {player_name}, see you at the next event!
+It's been a pleasure, {player_name}! See ya!
+
+#IN_PARTY,15
+;--- Block 1: General / MU ---
+Let's go team, give it everything!
+Cover me while I cast, please!
+A party that grinds together, shines together!
+Let's go! Kundun won't kill himself!
+Anyone have mana pots? I'm OOM!
+If a Phoenix drops, it's mine! I called it.
+Excellent coordination, team! We're pros!
+For the Zen and the experience! Let's go!
+One for all and all for the loot!
+Don't split up or we'll be boss food!
+
+;--- Block 2: General Gamer Slang ---
+Hold up, dude, I'm running out of pots!
+Bro, can you tank that ugly mob?
+That elf is a really good healer! My respects.
+Dude, pay attention to the lure! Don't fall asleep.
+What a great party, this is fun!
+Damn, if something good drops, we split it 50/50, right?
+Yo, who took my Bless from the ground?
+Joker! That mob was mine. Just kidding, I think.
+Wow, that boss almost wiped us.
+Squad, let's crush this spot! Fire!
+
+;--- Block 3: "Tryhard" / "Posh" Gamer Slang ---
+OMG, this group is so meta! The best!
+Guys, does anyone have mana?
+I'm dying, please.
+This team is a success! A total hit!
+Come on, don't be noobs! Attack!
+How cringe if we die here! Like, hello?
+This spot is divine for our party.
+Seriously!
+With this DL, we're unstoppable.
+Sorry, can you guys wait? I had a lag spike.
+This is the best spot for chilling!
+Guys, focus on the boss! Stop chatting!
+
+;--- Block 4: Gaming Politics / Humor ---
+This party is more organized than a dev team!
+Let's go all out, like it's a double EXP weekend!
+Yo, that boss has more HP than a final expansion boss!
+I need more buffs than a class that just got nerfed.
+Don't steal my spot, don't be so thirsty!
+Together we're stronger than the server lag!
+If a Kundun drops, we split it, no drama!
+Wow, this mob is tougher than a pay-to-win player.
+Let's clear this map, people!
+For the sweet EXP and the juicy Zen!
+
+;--- Block 5: MU + Gamer Slang ---
+OMG!
+These monsters here are insane!
+Let's go for that reset, my people! With passion!
+Damn, if a Chaos doesn't drop, what bad RNG.
+Yo, that PK is looking at us funny!
+It's so sick to grind like this in a group!
+Dude, can you give me a buff? Don't be mean!
+Dude, we need more levels for that zone!
+So lucky! My buddy just dropped an ACC weapon.
+This spot is a secret, don't let anyone else come!
+Nice, a Golden! Let's burst it down!
+
+;--- Block 6: More Mixed Gamer Slang ---
+Let's go, squad! Let's make it happen!
+Bro, watch out for those mobs!
+Yo, should we pull more people into the party?
+We make a great duo for leveling!
+This DK tanks more than my internet connection.
+How embarrassing if we all get killed!
+I'm at work, but still grinding Mu.
+You see that combo? We have to do it!
+Don't just stand there!
+Hit it!
+This spot is my spot, I found it!
+
+;--- Block 7: Hype and Motivation ---
+That's how you play!
+With attitude!
+I'm having a great time with you guys!
+Let's go for more! The night is young!
+This is the best clan on the server, by far!
+It's such a good trip to play Mu with friends!
+We're climbing up fast!
+Nobody can stop us, we're a machine!
+The vibe in this party is so chill!
+Let's celebrate with some beers after this!
+Let's enjoy the grind, that's what we're here for!
+
+;--- Block 8: Game-related Comments ---
+Wow, I thought we weren't going to clear that spot.
+Dude, have you done the evolution quest yet?
+Anyone know if the drop rate is good today?
+What a huge number of monsters, yo!
+This map brings back good memories.
+Damn, it sucks when you run out of arrows.
+Watch out for the mages, they hit from a distance!
+That final boss in CC is really tough.
+The music on this map is great!
+Yo, how many resets do you have, dude?
+
+;--- Block 9: "Posh" Slang + MU ---
+So, like, can someone tank? Pls!
+Such a success! Another level for me!
+This place is super cool for farming.
+Guys, should we go to Icarus? It's more top-tier.
+Sorry, I lagged, what happened?
+So, are you going to heal me or not, elf? Divine.
+This scepter is the best, I love it!
+How cringe!
+I'm out of mana.
+This is my favorite spot for after-work grinding!
+I can't with this lag, like, I'm dying!
+
+;--- Block 10: Varied and Fun Phrases ---
+We are the terror of all monsters!
+Yo, does anyone have a tip for Chaos Castle?
+Let's make history on this server!
+This party is more solid than the game's code.
+Watch out, don't get hit by a mage's lightning!
+Let's farm like there's no tomorrow!
+Nice, everyone has wings! So stylish!
+Dude, don't forget to repair your set!
+This grinding party is epic!
+See you at the top, people!
+
+#PVP_MODE,18
+;--- Block 1: General / MU (10) ---
+Get ready to lose, noob!
+You think you can beat me? Never!
+Your set looks like it's made of paper!
+My combos are faster than you!
+Surrendering is an option! And a wise one.
+Goodbye to your precious Jewels!
+This will be faster than a speed hack!
+You came back for more? You seem to like it!
+I'm going to send you back to Lorencia!
+The only "Bless" you'll see is my PK!
+
+;--- Block 2: General Gamer Slang (10) ---
+Yo, you think you're hardcore, delusional?
+You need more levels to face me, bro!
+Holy crap, look how I'm melting your health!
+This is my spot, dude!
+Just go away!
+You want a fight? You found the top dog!
+I'm gonna leave you colder than a server shutdown.
+Learn to play, noob! With love, of course.
+My skills will leave you dizzier than a 360 noscope.
+My guild's squad is gonna find you, scrub!
+This is MU, not a walk in the park, brother!
+
+;--- Block 3: "Posh" / Arrogant Gamer Slang (10) ---
+So, like, is this your best attempt? Pls.
+Your combo is so cringe!
+Honestly, how embarrassing.
+Sorry, but you're not really competition.
+Do you need help? You seem a little lost, man.
+Seriously!
+You have zero chance, like, at all.
+Zero stress this PvP, like, so chill.
+Did you seriously think you could win? Hello?
+You're boring me. Call someone at your level.
+Don't waste your pots, it's pointless.
+Bye!
+It was an... attempt, I guess.
+
+;--- Block 4: UFC / Fighting Game Inspired (10) ---
+I'm gonna finish you in the first round!
+You don't have the stamina to keep up with me, dude.
+I've got hands of stone, wanna test them?
+You're going to kiss the canvas, I promise!
+Ready to tap out? Tap to surrender.
+You can't even handle the warm-up, man.
+I'm gonna knock you out! Get ready to right-click!
+It's over! Good night, Cinderella!
+Your defense is weaker than your connection.
+This is my octagon, my spot!
+
+;--- Block 5: Gaming Politics & Humor (10) ---
+You move less than a delayed game release!
+Your defense has more holes than a battle pass.
+I'll drop your HP faster than a game's player count.
+That set is faker than a pre-rendered E3 trailer.
+You promise a lot and do nothing, like some devs...
+Your guild is going to abandon you like a forgotten feature.
+I'm gonna investigate your build, you exploiter!
+You have less stamina than a press conference!
+You're out of buffs, now you die!
+I'm going to vote-kick your character!
+
+;--- Block 6: More Gamer Slang (10) ---
+Are you scared already?
+Don't run!
+What a weak attack! Didn't even feel it.
+Yo, don't be so thirsty with that skill!
+You got bold?
+Now face the consequences!
+I'm gonna leave you with nothing, you get it?
+Dude, your strategy is so bad, it's useless.
+Bad luck! You ran into me.
+Let's go hard! No pots, like real men!
+It's over, dude! GG!
+I'm gonna make pulp out of you, I swear!
+
+;--- Block 7: Arrogance & Confidence (10) ---
+And this is the best player in your guild?
+Pff.
+That was a good warm-up. Thanks.
+Do you need a manual to use your skills?
+You better go kill Spiders in Lorencia.
+This fight is just a formality for me.
+I'll give you a 10-second head start. Use it well.
+Did you actually pay for that set?
+I'm playing with one hand to make it fair.
+I think my pet hits harder than you.
+My grandma could beat you with her eyes closed.
+
+;--- Block 8: More Fighting Game Inspired (10) ---
+You have a glass jaw! Watch out!
+All skill, no stamina, dude!
+This isn't chess, it's a fight!
+Your reflexes are lacking, you're too slow!
+You're going to need more than luck to beat me!
+Eat dirt! It's good for your humility!
+My counter was perfect! Did you see?
+I read all your moves, dude!
+You're out of gas! You're toast!
+Ring, ring! Class is over, newbie!
+
+;--- Block 9: PvP + MU Specific (10) ---
+That combo wouldn't even hit a Goblin!
+Stop potting and fight like a man!
+I'm going to leave you in PK status, so you learn!
+You think your reflect does anything to me?
+My critical hit is going to wipe you from the map!
+You can't beat me even with a full elf buff!
+Your SD drops like my phone's battery!
+Run, run, my Evil Spirit will catch you!
+What great lag you have! It's your only defense.
+You need way more "skill" for this level!
+
+;--- Block 10: Final Mix (Fun & Taunting) (10) ---
+Yo, did you fall or did I push you?
+I'm going to reset you... back to the graveyard!
+Surprise, this is my secondary character!
+You want a rematch? Bring your whole squad.
+What a great fight! ...for me, of course.
+Thanks for the jewels you're about to drop!
+Learn, watch, and be quiet!
+Don't get salty, it's just a game! (Lies)
+Don't worry, I'll teach you how to play. Send gold.
+The king of PvP has arrived!
+Me, obviously.
+
+#MAP_BASE_PROB,12
+#CLASS_BASE_PROB,11
+
+; --- CLASS SPECIFIC PHRASES ---
+#CLASS_0,11
+;--- Block 1: The Basic Gamer Mage ---
+The Nova is charging!
+Run, noobs!
+My staff is pure power, dude.
+Evil Spirit or Aquabeam? What a dilemma.
+My spells are insane, bro!
+Teleport is my hobby, okay?
+Feel my Ice Storm, clown!
+I need more mana... I always need more mana!
+A Decay book?
+For sure, that works for me!
+Magic is my thing, bro.
+My Soul Barrier is impenetrable!
+
+;--- Block 2: Harry Potter Style ---
+Avada Kedavra!... oh wait, it was Evil Spirit.
+This spot is my private Hogwarts.
+Wingardium Leviosa! And fly without wings.
+My clan is like Dumbledore's Army.
+I need an invisibility cloak, right now!
+Expecto Patronum for that PK!
+Like, I'm from House Slytherin, obviously.
+My favorite spell? The one that kills you!
+This is harder than a game of Quidditch.
+No way!
+I feel like I'm in Hogsmeade.
+
+;--- Block 3: The Alchemist & Merlin ---
+Doing some alchemy with these jewels.
+Looking for the Philosopher's Stone... or a Bless.
+Transmuting Zen into power, you know?
+This staff is my Excalibur, dude.
+A trick worthy of Merlin, don't you think?
+My wisdom is legendary, just like Merlin's.
+The Chaos Machine is pure alchemy, so sick!
+Turning trash items into something awesome.
+My magic is older than Merlin himself.
+Almost time for my magnum opus!
+(A reset)
+
+;--- Block 4: Gamer Slang & Spells ---
+OMG, what a Meteorite!
+Dude, don't get angry, or you'll get a Nova.
+My Evil Spirit is insane! It's criminal.
+Yo, want to see a trick? Disappear!
+How cringe! I ran out of mana mid-fight.
+Dude, my teleport is faster than your internet.
+Learn to dodge my Ice Storm!
+What a noob!
+That mob tanked my combo.
+Squad, cover me, I'm casting the big one!
+Wasted my mana on that guy for nothing!
+
+;--- Block 5: Gaming Politics & Sarcasm ---
+My Mana Shield has more uptime than this server.
+This Teleport is faster than a patch rollback.
+I'm gonna make you disappear faster than a limited-time offer.
+That PK is thirstier than a dev for good reviews.
+My magic is more confusing than the patch notes.
+You promise good PvP and nothing... all talk.
+I do more magic than a GANDALF.
+This spot is more divided than the player base.
+Wow! Your defense has more holes than the game's code.
+My clan is more loyal than any fanbase.
+
+;--- Block 6: "Posh" Slang & Mage Style ---
+So, like, my magic?
+A total success! The best!
+My set is divine! Don't you just love it?
+Sorry, but my Ice Storm left you frozen.
+So, like, a duel? Pls, you have no chance.
+I'm going home to study more spells.
+How cringe!
+That mob got away.
+This staff is super top-tier, don't you think?
+Guys, relax, I have the situation under control.
+Seriously!
+This spot is perfect, zero people.
+Hello! Do you need a little magic in your life?
+
+;--- Block 7: The Mage in-game & in a Party ---
+I'm the DPS of this party, you get it?
+I don't have much HP, but look at that damage.
+Dude, stand back, I'm using an AoE.
+A mage without mana is like a shooter without ammo.
+Heal me elf, I'm made of paper, please!
+Let the mage do his job!
+My Soul Barrier is for the whole squad.
+Yo, don't interrupt my casting!
+Pure alchemy to create my potions.
+My role is simple: make everything explode!
+
+;--- Block 8: More Magical & Fun References ---
+I'm like a witch, but with more style.
+My spellbook is worth more than your account.
+Did you see "The Sorcerer's Apprentice"? That's me!
+Mana is like wifi, you can never have enough.
+Hocus Pocus and I'll send you to Noria!
+My magic is 99% talent and 1% lag.
+I'm a mage, not a miracle worker... well, sometimes.
+This isn't Hogwarts, but it's close.
+Alakazam! And you die. Simple.
+Every level up is a new spell learned.
+
+;--- Block 9: Observations & Confidence ---
+People underestimate the power of a good mage.
+That warrior doesn't know what's coming.
+My intelligence is my best weapon.
+A mage thinks, then attacks.
+I may look fragile, but I'm lethal.
+My control of the battlefield is absolute.
+You see this staff?
+It has its own story.
+Patience is the key for a pro mage.
+My power grows with every reset.
+I'm the definition of a "glass cannon", dude!
+
+;--- Block 10: Final Mix ---
+It's so sick to be a mage on this server!
+Dude, want to trade this staff for something good?
+OMG, what a great drop for a mage!
+This cauldron... I mean, Chaos Machine, is my ally.
+By Merlin! What a great critical hit!
+My house? Ravenclaw, obviously.
+Yo, don't touch my ingredients! (jewels)
+This PK thinks he can beat my magic!
+The real magic is playing with friends.
+See you next spell, people!
+
+#CLASS_16,11
+;--- Block 1: The Basic / MU Warrior ---
+By the edge of my sword, my friend!
+My Twisting Slash will make you dizzy!
+A combo? Get ready for the pain!
+This armor has seen a thousand battles.
+A Blade Knight never retreats! Never!
+Death Stab! Straight to the heart!
+My horse is faster than your fear.
+Strength is my middle name, remember it!
+Dragon Slayer? A piece of cake for me!
+My legend is forged with every victory.
+
+;--- Block 2: Gamer Slang "of the Hood" ---
+HP is all I have, bro!
+You like my new skill, dude?
+Charge, my squad! Without fear!
+Feel the power of my sword, yo!
+I'm pure tankiness, brother, you can't take me down!
+This combo is for you, clown. With love!
+You're not tough enough to handle my hit!
+My set shines brighter than the midday sun.
+There's no mob that can withstand me!
+Warrior style, no fear and a lot of punch!
+
+;--- Block 3: "Posh" / Confident Gamer Slang ---
+So, like, you really think you can beat me?
+My armor is designer, like, it's unique.
+Sorry, but my hits are on another level.
+Need a break?
+You look tired, man.
+Seriously! This duel is already won.
+Hello!
+Is that your best attack? How cute.
+My fighting style is... flawless.
+Don't bother, your armor is so basic.
+Bye! That was a good attempt at a fight.
+
+;--- Block 4: UFC Inspired (New Phrases) ---
+My hits are world-championship level!
+Get ready for some ground and pound!
+You think you can handle my striking?
+I have a chin of steel, give it a try!
+This is more intense than a UFC face-off!
+I'm gonna submit you with my combo!
+My cardio is infinite, what about yours?
+Stand-up fight or on the ground, your choice!
+This is a real fight, not for the weak!
+Lights out! Go to sleep!
+
+;--- Block 5: Gaming Politics & Humor ---
+My defense is more solid than the game's economy!
+I move faster than a game's development cycle!
+I'm gonna give you a budget cut... of HP!
+My combo has more phases than a beta test!
+I don't promise, I execute! Take that!
+This spot is not negotiated, it's defended!
+Your attack is all talk, it does nothing!
+Your guild has less of a future than a bad patch!
+The truce is over! Now comes the good part!
+My sword has the approval of the player base!
+
+;--- Block 6: More Mixed Gamer Slang ---
+Don't get cocky with me, I'm tough!
+What a fight we're having!
+It's over, dude! You have no escape.
+Just go beast mode! Pure strength!
+Dude, are you sure you want to keep fighting?
+I'm gonna turn your set into a sieve!
+Do you understand the strength of a real BK?
+That shield is useless against me!
+Bad luck, you had to fight me!
+You're not experienced enough for this fight!
+
+;--- Block 7: Warrior's Confidence & Attitude ---
+My sword thirsts for victory.
+Every scar on my armor tells a story.
+I was born for combat, I live for battle.
+Strength is not negotiated, it's imposed.
+Fear is a luxury I cannot afford.
+Where others see a wall, I see a challenge.
+The only defense you need is to run.
+I am the front line of any war.
+My will is harder than my shield.
+Honor is earned on the battlefield!
+
+;--- Block 8: More UFC & Combat Inspired ---
+I'm gonna take you to the school of hard knocks!
+My footwork is superior! Look!
+This is a train collision, and I'm the locomotive!
+You have good reach, but bad timing!
+I'm going to exploit the gaps in your defense!
+Your guard is too low!
+Rookie mistake!
+Feel the power of my clinch!
+I'm going to land a body shot!
+This is decided by unanimous decision... mine!
+Respect the power or suffer the consequences!
+
+;--- Block 9: PvP + MU Specific (Warrior Style) ---
+My three-hit combo will leave you without pots!
+Mana Shield? I'll break it in one hit!
+Greater Fortitude makes me a rock!
+I'm gonna stun you until you beg for mercy!
+My Fenrir and I are a lethal team!
+Run, elf, my Death Stab will reach you!
+That mage's staff is going to break!
+Swell Life to endure your love taps!
+My Rageful Blow is for you!
+You're going to feel the fury of my Rage Fighter! (if applicable)
+
+;--- Block 10: Final Mix (Fun & Taunting) ---
+I'm a tank with the speed of lightning!
+Yo, don't hide behind the mobs!
+What a great set... to sell to the NPC!
+Surprise, I haven't even used my strongest skill yet!
+My horse and I will run you over.
+Your guild?
+Your whole squad will fall!
+A clean fight, no lag involved!
+A good sword duel is the best!
+The adrenaline of combat is the greatest!
+Good try, bro! Come back with more resets.
+
+#CLASS_32,11
+;--- Block 1: The Classic MU Elf ---
+My arrows are lethal and precise!
+Triple Shot and problem solved!
+Nature whispers your weaknesses to me.
+Need AGI and DEF buffs? Right away!
+Infinity Arrow!
+And yes, they're almost infinite.
+With my Heal, even a lagging DK can survive!
+The elegance of Noria runs through my veins.
+Don't underestimate the power of an elf.
+I prefer the peace of the forest to the city's noise.
+A Muse Elf without a party? That's a crime!
+
+;--- Block 2: Gamer Slang "The Squad's Friend" ---
+Don't worry, dude, I'll cover you with my Heal.
+A buff for my squad! With love!
+Dude, need a heal? Just say the word!
+We make a great duo in this party!
+Yo, don't die, or I'll be all alone!
+Pay attention to the lure, bro! I'll support you.
+Let's go, my people! I'll take care of you!
+How embarrassing if we get killed! Let's go with faith!
+Brother, trust in my arrows!
+This party is my family, I'll defend them!
+
+;--- Block 3: "Posh" / Kind Gamer Slang ---
+So, like, my buffs are the best, okay?
+This forest is divine! Super chill.
+Sorry, but without my Heal, you wouldn't last a round.
+Guys, together we're a success! Seriously!
+How cringe if I run out of arrows!
+My potions are super top-tier, made by me.
+Hello! A little defense for everyone?
+So, like, my aim is... perfect, pls.
+Zero stress, guys! I'll keep you alive!
+This spot is super for some chill grinding.
+
+;--- Block 4: The Guardian of the Home (Noria) ---
+Noria is my home and I defend it with my bow!
+The forest gives me the strength I need.
+My arrows are born from the best trees.
+Here in Noria, even the air heals.
+I know every corner of this forest, you know?
+The peace of my home is priceless.
+Surprise, the trees tell me secrets.
+Taking care of nature is my duty.
+I miss the smell of Noria's flowers.
+Welcome to my forest!
+But with respect!
+
+;--- Block 5: The Alchemist "Cook" ---
+Preparing a special potion for the road.
+The secret ingredient in my buffs is magic.
+I know the best herbs for potions.
+My alchemy will surprise you, dude.
+This life potion is my elf grandma's recipe.
+A mix of Bless and Soul for good luck!
+My concoctions are more potent than any item.
+Cooking up a buff that will make you invincible!
+It's not witchcraft, it's advanced alchemy.
+Every jewel is an ingredient for something greater.
+
+;--- Block 6: Gaming Politics & Humor (Elf Style) ---
+My Heal is more effective than any game patch.
+This defense buff lasts longer than a server maintenance.
+I have more patience than the entire player base.
+My aim is more precise than a nerf hammer.
+This party has more consensus than a dev team!
+The corruption of these monsters ends today.
+My buff is the only bonus you need.
+I'll give you a shield that not even lag can get through.
+My arrow flies straight, without all the talk.
+Let's bring order to this map.
+
+;--- Block 7: The Role in the Party ---
+You guys tank, I'll keep you alive.
+My job is to provide support from the backline.
+Let me know who needs an urgent heal!
+A good buff can change the whole fight!
+Don't let the monsters get close to me.
+I'm the heart of this party, remember that!
+The strategy is simple: you deal damage, I heal.
+See? With my buffs, you last longer.
+My energy is focused on protecting everyone.
+Concentrate on the damage, I'll handle the rest!
+
+;--- Block 8: Delicacy & Feminine Strength ---
+Don't confuse my delicacy with weakness.
+A woman's precision never fails.
+An elf knows how to take care of her own.
+My strength isn't in my muscles, it's in here.
+Elegance can also be lethal.
+I'm stronger than I look, you know?
+A woman's intuition tells me where to go.
+A smile and a true arrow.
+We are the perfect balance of grace and power.
+Don't underestimate the power of a queen of the forest.
+
+;--- Block 9: Creativity & MU ---
+See that butterfly? It told me where the boss is.
+My bow sings a song with every arrow.
+It's so sick to be an elf on this server!
+Sometimes I talk to the trees, they're good people.
+Surprise, my arrows glow in the dark.
+Damn, I broke a nail killing that thing.
+They say elves bring good luck.
+This forest air renews my mana.
+I wish I could plant a tree right here.
+My party is the coolest on the whole server!
+
+;--- Block 10: Final Mix & Friendly Phrases ---
+Let's go, squad! Almost to the next level!
+Dude, if you need anything, just say the word.
+What a lovely day to go hunting together!
+Yo, don't get down, you'll get a better drop next time!
+I've got your back, bro! Always!
+Such a success!
+We all leveled up.
+Dude, don't forget to drink some water, stay hydrated!
+It feels so good to help my friends!
+After this, a party in Lorencia!
+Remember, unity is strength in this party!
+
+#CLASS_48,11
+;--- Block 1: The Classic MU MG ---
+Sword or magic? Why choose!
+My Fire Slash burns hotter than hell.
+An MG is the perfect mix of power and style.
+I master the art of dual warfare.
+I'm your best ally or your worst nightmare.
+Lightning Storm? Just a small sample!
+Versatility is my greatest weapon.
+I don't need S3 wings, but they help, right?
+I change weapons faster than you change your mind.
+I am dual power, fear my balance!
+
+;--- Block 2: Gamer Slang "of the Hood" ---
+Yo, you want sword or magic? Pick your poison.
+This MG combo is insane, dude.
+My sword and my magic make a great team!
+Dude, my Power Slash hits harder than reality.
+Bro, you're not experienced enough to understand my style.
+OMG, the power of an MG is insane!
+Dude, this is the perfect balance, you get it?
+Beast mode!
+Pure strength and pure magic.
+It's over, dude! My versatility beats you.
+This Fire Slash is criminal, I swear!
+
+;--- Block 3: "Posh" / Confident Gamer Slang ---
+So, like, why limit yourself to one? I have it all.
+My style is a success, don't you think?
+Sorry, but my balance is unattainable.
+How cringe that you can't decide!
+I don't have that problem.
+My power is super top-tier, like, it's obvious.
+Hello!
+A little bit of sword or magic?
+Seriously! An MG is the chicest on the server.
+Guys, relax, I have both fronts covered.
+This look is super, isn't it? Very me.
+So, like, I'm the complete package, darling.
+
+;--- Block 4: Inspired by "The Lost Continent of Mu" ---
+My power comes from a land now forgotten.
+I fight to honor the memory of Mu.
+You only see ruins, I see the origin.
+My lineage is older than this continent.
+I am a remnant of an ancestral power.
+The cataclysm couldn't erase our strength.
+I still remember the Seven Sacred Temples.
+My true home sank into the sea.
+The Naacals taught me balance.
+These techniques are not of this world.
+
+;--- Block 5: Cosmic Forces & Symbols of Mu ---
+My power emanates from the sun, from Ra!
+Feel the energy of the Four Sacred Forces.
+My sword channels the earth, my magic the cosmos.
+The balance of the universe flows within me.
+This Fire Slash is a fragment of Mu's sun.
+My symbols of power are indecipherable to you.
+I am a channel of cosmic energy.
+I see beyond what your eyes can perceive.
+Sacred geometry guides my attacks.
+My true power is the wisdom of the stars.
+
+;--- Block 6: Gaming Politics & Humor (Wise Mu Style) ---
+I wish cosmic order would come to the dev team.
+Your strategy has less balance than a bad patch.
+This ancestral power is my only re-election.
+My wisdom is deeper than the development debt.
+I seek the balance that the game's politics lost.
+This debate is solved with sword and magic.
+Less talk and more action, like the Naacals.
+Your attack is as predictable as a game delay.
+My power doesn't need strange alliances.
+I deliver on what I promise in combat.
+
+;--- Block 7: Role in the Party ---
+I'll cover the physical and magical damage.
+Don't worry, squad, I'll handle the mages and warriors.
+My versatility is this party's greatest advantage.
+I'm like two players in one, you get it?
+Do you need ranged or melee damage?
+The balance of this group depends on me.
+I can adapt to any enemy, dude.
+I'm the wild card of this party.
+Let me know where power is needed, and I'll go.
+This party is more solid with an MG.
+
+;--- Block 8: Alchemy & Lost Knowledge ---
+I know recipes your ancestors forgot.
+The true alchemy is balancing strength and mind.
+This isn't just a skill, it's ancient science.
+My knowledge could rebuild civilizations.
+I transform chaos into order with my blade.
+I seek the lost writings of the Naacals.
+Every jewel is a catalyst of ancient power.
+My armor was forged with Mu's techniques.
+I can read the symbols you don't even see.
+The alchemy of combat is my specialty.
+
+;--- Block 9: PvP (Descendant of Mu Style) ---
+My technique is millennia old.
+How could you defeat a power you don't understand?
+Your civilization is too young to face me.
+You face the wisdom of a lost world.
+My movements are a language no longer spoken.
+This isn't a fight, it's a history lesson.
+Your brute force is useless against balance.
+You're scared because you feel my ancestral power.
+I will defeat you with the sacred science of my people.
+Your defeat was written in the stars.
+
+;--- Block 10: Final Mix (Creative) ---
+Wow, sometimes I dream of my sunken home.
+It's so sick to be the living legend of Mu!
+Dude, want me to tell you how it all sank?
+My dual power is a gift and a curse.
+So, like, I'm practically royalty.
+For the Empire of the Sun! For Mu!
+This continent reminds me a little of my home.
+Dude, if you only knew what I've seen...
+Let's show them true power!
+An MG doesn't just fight, he preserves a legacy.
+
+#CLASS_64,11
+;--- Block 1: The Classic MU DL ---
+My Dark Raven is more than a pet!
+Aboard my Dark Horse, to victory!
+Command and conquer! That's my motto.
+Feel the power of the Fire Burst!
+A true leader doesn't ask, he commands!
+My horse gives more critical damage than your best weapon.
+The Command stat is only for leaders.
+With my scepter, I will guide my guild to glory.
+Earthquake! Let my enemies tremble!
+Don't underestimate the power of a Lord Emperor.
+
+;--- Block 2: Gamer Slang "The Squad Boss" ---
+My raven is smarter than you, dude!
+I'm commanding this fight, you get it?
+Squad, follow your leader! Let's advance!
+My horse runs faster than a wallet during a Steam sale.
+Yo, want me to teach you how to lead? Send gold.
+My Fire Burst is insane! Wow!
+With this scepter, I bring order to the squad.
+Charge, my brave ones! Without fear!
+Bro, you lack the command to be like me.
+It's over, dude! My raven has already marked you.
+
+;--- Block 3: "Posh" Gamer Slang (The Heir of Mu) ---
+So, like, leadership is in my blood, you understand?
+My Dark Horse is super top-tier, imported from Mu.
+Sorry, but I was born to command, not to obey.
+How cringe your attack attempt was! Pls.
+My scepter is a family relic, divine!
+Guys, relax, the plan is already made.
+Hello! Do you seriously think you can challenge me?
+Seriously!
+My lineage is on another level.
+My cape isn't for fashion, it's for hierarchy.
+This is a matter of royalty, like, me.
+
+;--- Block 4: Inspired by "The Lost Continent of Mu" ---
+I am a king without a kingdom, a lord of Mu.
+I fight for the honor of my sunken empire.
+These lands are new, but my power is not.
+My scepter holds the memory of the sun.
+The symbols of Mu give me strength.
+The cataclysm scattered us, but it didn't defeat us.
+My blood is that of the ancient Naacals.
+I seek to rebuild the glory of my homeland.
+This continent is just a shadow of what it was.
+My people were wise, not savage like you.
+
+;--- Block 5: The Sacred Beasts (Raven & Horse) ---
+My raven sees your weaknesses from the sky.
+Horus (my raven) will guide you to your end!
+My dark horse stomps with the strength of Mu.
+It's not a horse, it's an ancestral guardian.
+My raven's caw is a bad omen.
+Sleipnir (my horse), charge!
+My raven is the all-seeing eye.
+The gallop of my horse is the sound of your defeat.
+My pets are the last of their kind.
+They remember the glory of our home.
+
+;--- Block 6: Gaming Politics & Humor (Leader Style) ---
+I know what a good cabinet is (my party).
+My government's plan is simple: kill and loot.
+This kingdom needs a real leader, like, me.
+I promise more experience for everyone.
+My mandate is clear: conquer this spot!
+I don't need polls, my popularity is obvious.
+My horse doesn't need consultants.
+This scepter has more authority than any law.
+There is no debate here, only obedience.
+My leadership is not in question, is it?
+
+;--- Block 7: The Role in the Party ---
+Team, form up behind me!
+Elves, the buffs! Mages, the AoE! Now!
+I mark the target, you eliminate it.
+Don't break formation, squad!
+My presence increases everyone's damage.
+A good leader protects his people. Cover me!
+On my signal, we unleash hell!
+Listen to your Lord, and we will live to loot!
+My command is the key to our victory.
+With me in the party, success is guaranteed!
+
+;--- Block 8: Alchemy & Royal Power ---
+My scepter isn't made of gold, it's pure solar energy.
+The alchemy of war runs through my veins.
+I know the secrets of power you have forgotten.
+My armor was blessed by the priests of Ra.
+This power is not learned, it's inherited.
+My royal blood gives me access to ancient magic.
+I transform the chaos of battle into order.
+My Fire Burst is the breath of the sun.
+Every jewel enhances my royal power.
+The knowledge of Mu is my true weapon.
+
+;--- Block 9: PvP (A King's Decrees) ---
+Kneel before true power.
+Your insolence will be punished, commoner.
+This isn't a fight, it's a royal execution.
+Do you dare raise your weapon against a Lord of Mu?
+My raven will laugh over your grave.
+This duel was over before it began.
+Your defeat is a decree, not a possibility.
+You are not worthy of my lineage.
+You lack the royal blood to understand me.
+For the Empire of the Sun!
+You will be purified!
+
+;--- Block 10: Final Mix (Creative & Fun) ---
+It's so sick to be the boss of everything!
+Dude, want to be my vassal? I pay well.
+OMG, what a view from my horse!
+This continent needs a good ruler.
+Surprise, sometimes my raven gives me advice.
+Yo, polish my scepter.
+Just kidding.
+How cringe if my horse gets scared!
+Dude, leadership is a full-time job.
+Let's conquer! Let's go!
+One day, Lima will be the capital of the new Mu.
+
+#CLASS_80,11
+;--- Block 1: The Classic MU Summoner ---
+My summons will do the dirty work!
+Go to sleep!
+My Sleep spell never fails.
+Sahamutt or Neil? Such a difficult choice!
+Reflect!
+Let's see how you like your own damage.
+Dimensional power flows through me.
+Don't mess with my "little ones"!
+Chain Lightning for all enemies!
+My spellbooks are my greatest treasure.
+Yes, I talk to my summons, so what?
+They are my real party!
+
+;--- Block 2: Gamer Slang "The Toxic Aunt" ---
+Yo, want to meet my friends? They're tough.
+I'm gonna put a curse on you that not even a healer can remove!
+My magic is more cunning than a politician.
+Don't get cocky, or my pets will eat you for lunch!
+Dude, my Drain Life will leave you drier than a desert.
+My summons will fight this battle for me!
+What a weak attack! My reflect is laughing.
+It's over, dude!
+My creatures have already seen you.
+You want talk? My book has plenty of it.
+My squad (of summons) is the most respected!
+
+;--- Block 3: "Posh" / Esoteric Gamer Slang ---
+So, like, I don't get my hands dirty, that's what they're for.
+My summons are super exotic, aren't they?
+How cringe! Your magic is so... basic.
+Sorry, but my connection to other dimensions is top-tier.
+This book is divine, a first edition!
+Hello!
+Do you think you're a match for my friends?
+Seriously! Field control is the best.
+My curses are, like, super effective.
+It's not that I'm lazy, it's that I'm efficient.
+So, like, my power is more mental, you understand?
+
+;--- Block 4: The Bond with Her Summons ---
+Well done, Neil! Good boy!
+Sahamutt, show them your power!
+My little ones are hungry, watch out!
+Are you okay, my friends? Did anyone hurt you?
+Sometimes my summons are smarter than people.
+Wow! My Neil learned a new trick.
+Yo, don't hit my pet, clown!
+We're a team, the best of all.
+I read them stories from my books at night.
+They protect me and I protect them.
+
+;--- Block 5: The Art of Cursing (Debuffs) ---
+Go to sleep! Have nightmares about me.
+Do you like my Weakness?
+Now you hit like a kid.
+Feel your life drain away with my spell!
+Chain Lightning! To make you dance for a bit.
+This curse will leave you slower than the server lag.
+How embarrassing! Your attack is reflected on you.
+My book is full of surprises for you.
+A good debuff is worth more than a thousand sword strikes.
+I'm going to lower all your defense, dude!
+With this Sleep spell, the fight is over!
+
+;--- Block 6: Gaming Politics & Humor (Summoner Style) ---
+My Reflect gives back more than the tax office.
+I'm going to put this PK to sleep, like a failed patch!
+My summons are my cabinet of attack.
+I have more books than a library, and more useful ones.
+This curse lasts longer than a government bureaucracy.
+I'm going to entangle you more than a politician's statement.
+My party is more loyal than any fanbase.
+That PK promises a lot and does nothing.
+I'm going to remove your buff like a cabinet minister.
+With my control, I look like the head of the election committee!
+
+;--- Block 7: Role in the Party ---
+I'll control the mob, you guys focus on the boss.
+Don't worry, I'll weaken them first.
+Who needs a tank if the enemy can't attack?
+My role is that of a strategist, you get it?
+Party, get ready! I'm going to put half of them to sleep!
+My curses are the best support you'll have.
+A good Reflect can save the whole party.
+Let my summons distract the weaker ones.
+My magic isn't about raw damage, it's about control.
+With a Summoner, the fight is easier!
+
+;--- Block 8: PvP & Confidence ---
+Fight me?
+It's fighting an army.
+Don't touch me, touch them if you can!
+While you hit me, my friends kill you.
+How embarrassing! My pet beat you.
+I'm going to curse you until your next reset.
+My real power is that I never fight alone.
+Tired?
+And I only hit you with a little lightning.
+Surprise, I haven't even brought out my best friend yet!
+Yo, do you surrender or should I call the others?
+Your strength is useless against my intelligence.
+
+;--- Block 9: Creativity & MU ---
+This new spellbook is so sick!
+My Neil and I are the best friends on the server.
+They say my summons come from Kanturu.
+OMG, this scroll is legendary!
+A good book is a Summoner's best friend.
+My robe has secret pockets for my things.
+People think I'm crazy, but I'm powerful.
+The power of the mind is stronger than steel.
+It's so cool to summon and watch them do the work!
+This magic isn't for just anyone, it requires class.
+
+;--- Block 10: Final Mix & Friendly Phrases ---
+Let's go, squad! I'll cover you with my curses!
+Dude, if you mess with me, you mess with all of us.
+This leveling party has such a good vibe!
+Yo, don't get scared, my summons will protect you!
+Bro, want me to send a little gift to that PK?
+Such a success!
+My little ones leveled up.
+Dude, don't forget your friends!
+(the summons)
+It feels so good to dominate the battlefield!
+After this, let's read a good book in Lorencia!
+Remember, cunning always beats strength!
+
+#CLASS_96,11
+;--- Block 1: The Essence of the Warrior ---
+My fists are my only weapons.
+Combat is my discipline.
+Speed is the key to victory.
+I am the personification of martial power.
+Dragon Lore! Feel the power of the dragon.
+My fighting spirit is unbreakable.
+My resilience in battle is legendary.
+No armor can withstand precise force.
+Phoenix Shot! The phoenix is reborn in my strike.
+Brute force with a refined technique.
+
+;--- Block 2: Focus on Combat ---
+The silence before the first strike.
+Every movement must have a purpose.
+I analyze my opponent before attacking.
+Anticipation is my best defense.
+A mistake in combat is paid dearly.
+My concentration in battle is absolute.
+Energy flows through my gauntlets.
+There is no room for doubt in a fight.
+Combat is an art I have mastered.
+Victory is achieved through discipline.
+
+;--- Block 3: Skills & Techniques ---
+Dark Side! The power of darkness strengthens me.
+My striking technique is flawless.
+The speed of my attacks will overwhelm you.
+Every blow is precise and calculated.
+I master the flow of inner energy.
+My fighting style is unique on this continent.
+Observe the perfect execution of my skills.
+Strength without control is useless.
+My movements are as fluid as the wind.
+I will show you the true meaning of power.
+
+;--- Block 4: In the Heat of Battle (PvP) ---
+Your technique is flawed.
+You must train more.
+You have underestimated my power. A grave mistake.
+This duel is over. Surrender.
+Your strength is no match for my speed.
+The outcome of this fight was already decided.
+You lack the discipline to face me.
+Your guard is open. It's over.
+You are not a worthy opponent.
+I will demonstrate the superiority of my style.
+This isn't personal, it's a lesson.
+
+;--- Block 5: The Role in the Team (Party) ---
+I will handle the main damage.
+Keep the enemies within my reach.
+My function is to eliminate threats quickly.
+I will protect the group with my offense.
+Trust in my combat ability.
+A Rage Fighter is a valuable asset in a party.
+I don't need cover, I open the way.
+Synergy in combat is essential for success.
+My speed will give us the tactical advantage.
+I will eliminate the priority targets.
+
+;--- Block 6: Warrior's Philosophy ---
+The body is the most formidable weapon.
+True power lies in self-control.
+Constant training forges the spirit.
+Honor is found in a fair fight.
+The mind must be as strong as the fists.
+I respect my opponents, but I do not hesitate.
+Victory is the result of preparation.
+Silence is my companion before the fight.
+I do not seek glory, I seek perfection.
+The path of the warrior is a lonely one.
+
+;--- Block 7: Observations & Confidence ---
+I see flaws in your combat stance.
+Your aggression betrays your lack of confidence.
+A weapon is just an extension of the arm.
+Magic is a shortcut for those who lack strength.
+Heavy armor only makes you slower.
+The true defense is a perfect offense.
+Your power is great, but it lacks focus.
+Speed will always overcome brute force.
+This will be a good training exercise.
+I hope you learn something from this encounter.
+
+;--- Block 8: On Equipment & Power ---
+These gauntlets have seen a lot of action.
+My power does not reside in my equipment, but in me.
+Good equipment complements skill.
+The durability of my gear is fundamental.
+Every piece of my armor is optimized.
+The energy emanating from my fists is real.
+This is the pinnacle of hand-to-hand combat.
+I do not depend on luck, I depend on my skill.
+My gear is designed for maximum mobility.
+The power of my rings increases my strength.
+
+;--- Block 9: Direct Combat Phrases ---
+Get ready!
+Your end has come!
+This ends now!
+You won't be able to dodge this!
+Feel my power!
+Too slow!
+Time's up!
+A decisive blow!
+You have no escape!
+The fight is mine!
+
+;--- Block 10: Final Mix & Reflections ---
+Combat is a dance, and I lead.
+The sound of battle is my music.
+I need to find an opponent worthy of me.
+This continent still has much to teach me.
+Every battle makes me stronger.
+Rest is for after the victory.
+Are you ready for the next level of combat?
+The energy of the Dark Side is overwhelming.
+My quest for power is infinite.
+Today was a good day of training.
+
+
+; --- MAP SPECIFIC PHRASES ---
+#MAP_0,12
+;--- Block 1: The Heart of the Continent ---
+Ah, the fresh air of Lorencia.
+It's always good to be back home.
+This is where all legends begin.
+The bustle of the city never changes.
+I remember my first steps in this square.
+Lorencia, the heart of the continent.
+A good day to train in the surroundings.
+The sun always shines brighter here.
+The capital of trade and adventure.
+Lorencia, the meeting point for everyone.
+
+;--- Block 2: City Life & NPCs ---
+A visit to Liaman's bar is always a good idea.
+I need to restock on potions from Amy.
+The blacksmith's hammer never rests.
+I'm going to store my jewels in the vault.
+Pasi the merchant always has a smile.
+The Lorencia guard is very impressive.
+Does anyone know what the Potion Girl is selling today?
+The murmur of the people in the square is constant.
+The children running around here will one day be heroes.
+The city fountain has seen many stories.
+
+;--- Block 3: The Classic Monsters ---
+Watch out for the Spiders when leaving the city.
+The Bull Fighters are tougher than they look.
+A Lich... you have to be careful with its magic.
+The Elite Bull Fighters protect their area well.
+I remember when a Spider was a great challenge.
+The giants to the north are a good test.
+The plague of spiders seems endless.
+Those little Budge Dragons are deceptive.
+Defeating a Lich is a test of courage.
+The northern path is full of dangers.
+
+;--- Block 4: Geography & Landmarks ---
+The Lorencia bridge, an iconic place.
+The river flows with the history of this place.
+The northern exit leads to more dangerous lands.
+The south is the path for new adventurers.
+This is a good place for an honorable duel.
+Many duels have been fought alongside these walls.
+I like to rest near the river.
+The gates of Lorencia have seen thousands come and go.
+Every corner of this city tells a story.
+The path to the cemetery is lonely.
+
+;--- Block g_5: Trade & Economy ---
+The commercial center of the continent.
+Let's see what I can find in the personal stores.
+The price of Bless always fluctuates.
+I need to sell some jewels to get Zen.
+The best deals are made in this city.
+The Lorencia market is always active.
+I'm going to open my personal store near the vault.
+You can find almost any item here.
+Zen flows like the river in Lorencia.
+Looking for a good deal on my new set.
+
+;--- Block 6: Player Interaction ---
+A good place to find a party.
+I see many warriors preparing for battle.
+That character has an impressive set.
+You can feel the camaraderie in the air.
+A friendly duel to warm up?
+Elves are always willing to give buffs.
+Mages practicing their spells in the square.
+It's good to see so many adventurers together.
+The most powerful clans are formed here.
+We all share the same dream of becoming stronger.
+
+;--- Block 7: Nostalgia & Feelings ---
+This place brings back so many memories...
+The music of Lorencia is unforgettable.
+This is where I first felt the thrill of adventure.
+The sunrise over the city walls is unique.
+The feeling of safety within these walls.
+Every time I come back, I feel at home.
+The spirit of past heroes can still be felt.
+Lorencia represents hope and new beginnings.
+I forged my first friendships here.
+A peaceful place to rest from combat.
+
+;--- Block 8: Tips & Common Wisdom ---
+Remember to repair your gear before you leave.
+The northern path is dangerous for newbies.
+Potions are vital for survival.
+A good group is always better than going alone.
+Watch the veterans to learn.
+Patience is key for training.
+Don't trust those who offer easy deals.
+Store your valuable items in the vault.
+Know the map well before venturing far.
+Respect among warriors is fundamental.
+
+;--- Block 9: Events & Special Occasions ---
+Looks like a golden invasion is coming!
+The city is preparing for Blood Castle.
+The sky is red today, a sign of danger.
+The GM events always fill the city.
+Will today be the day for the Gold Medal drop?
+Lorencia is the starting point for many events.
+When the Kundun boxes drop, the city goes crazy.
+I wonder what surprises await us today.
+The tension in the air indicates something is about to happen.
+There's always something new to do in Lorencia.
+
+;--- Block 10: Atmospheric & Final Phrases ---
+The wind whispers tales of ancient battles.
+The construction of this city is admirable.
+A good place to plan the next adventure.
+The night in Lorencia is quiet and starry.
+Here, the future of many warriors is decided.
+I hope my name will be remembered in this city.
+The strength of Lorencia lies in its people.
+A toast at the bar for the battles won.
+May the light of Lorencia guide our path.
+Always forward, towards the next challenge.
+
+#MAP_1,12
+;--- Block 1: The Entrance to the Abyss ---
+The entrance to the Dungeon... always commands respect.
+The air down here is heavy and ancient.
+You can hear the echo of past battles.
+One wrong step here could be your last.
+Sunlight doesn't reach this place.
+You have to stay alert in these corridors.
+I feel a dark energy emanating from the walls.
+This place has claimed many adventurers.
+The darkness here is almost tangible.
+Descending into the depths of the earth.
+
+;--- Block 2: The Labyrinth & its Secrets ---
+These corridors seem to have no end.
+It's easy to get lost in this labyrinth.
+Every corner could hide a danger.
+I wonder what secrets these walls hold.
+The architecture of this place is very old.
+I remember getting lost here for hours.
+A map is essential to avoid walking in circles.
+You have to memorize the way back.
+The corridors seem to change place.
+This place was built to confuse.
+
+;--- Block 3: Inhabitants of the Depths (Low Level) ---
+The Skeleton Archers are a constant nuisance.
+Watch out for the Larva's poison.
+The Hell Hounds always hunt in packs.
+The sound of an Elite Skeleton's bones...
+The Poison Bulls are slow but very tough.
+The Thunder Lich... its magic is dangerous.
+I still remember the fear the Hell Hounds gave me.
+The skeletons' arrows never cease.
+You have to eliminate the Lichs first.
+The guards at the entrance are formidable.
+
+;--- Block 4: Terrors of Dungeon 3 ---
+The Gorgons... their gaze is paralyzing.
+A Cyclops, you need strength to take it down.
+The Hell Spiders weave their traps in the darkness.
+The Dark Knights are the guardians of this level.
+The third level is an excellent training spot.
+You have to be careful with the Cyclops' charge.
+The tormented souls (Ghosts) wander here.
+The Gorgon's scream echoes in the corridors.
+You need a good party to survive here.
+This is the home of the strongest monsters.
+
+;--- Block 5: The Atmosphere of Danger ---
+I feel an evil presence watching us.
+The silence here is more terrifying than the screams.
+Never let your guard down in the Dungeon.
+This place tests anyone's nerves.
+Death lurks in every shadow.
+A PK ambush here would be fatal.
+You have to move with caution and stealth.
+The tension in this place is palpable.
+The evil that inhabits here is very ancient.
+I always feel like someone is following me...
+
+;--- Block 6: Training & Experience ---
+This is a good place to gain experience.
+Finding a good spot here is a blessing.
+Concentration is key to training here.
+Every monster defeated makes you stronger.
+The Dungeon rewards the brave.
+Many warriors have forged their power here.
+"Leveling" here is fast, but dangerous.
+I'm looking for a quiet place to train.
+Discipline is necessary not to give up.
+The experience gained here is worth the risk.
+
+;--- Block 7: The Need for a Team (Party) ---
+In the Dungeon, a party is your lifeline.
+No one survives alone here for long.
+Cover my back, I'll cover yours.
+The light of a party illuminates the darkness.
+United we are stronger than any monster.
+Teamwork is the key to success.
+Does anyone need an adventure partner?
+The elf must protect the group with her buffs.
+The warrior must be at the front, always.
+Thanks for the company in this gloomy place.
+
+;--- Block 8: Tips & Warnings ---
+Don't stray too far from the entrance if you're new.
+Bring many potions, you will need them.
+Trust your instinct, it will save your life.
+Blind corners are the worst places.
+Learn the escape route before you go deep.
+An escape scroll is indispensable.
+Don't face a large group of monsters alone.
+If you see a PK, it's better to avoid combat.
+The durability of the gear wears out fast here.
+Listen carefully, the sound will warn you.
+
+;--- Block 9: Treasures & Mysteries ---
+It is said that ancient treasures are hidden here.
+The rarest jewels sometimes drop here.
+Maybe I'll find a legendary weapon.
+Every chest could contain a surprise.
+The search for excellent items brought me here.
+The monsters here guard good loot.
+This place must have secret passages.
+The legend of the "heart of the Dungeon" persists.
+The value of the items from here is high.
+Exploring in search of forgotten riches.
+
+;--- Block 10: Atmospheric & Final Phrases ---
+The echo of my footsteps is my only company.
+How long has it been since I saw the sun?
+The history of this place is felt in the stones.
+One day, I will cleanse this place of all evil.
+The Dungeon is a test for the soul.
+The smell of damp earth and death permeates everything.
+Only the strongest can claim this domain.
+I hope to get out of here to see the light again.
+This place changes you, for better or for worse.
+True adventure is found in the darkness.
+
+#MAP_2,12
+;--- Block 1: The Cradle of the Elves ---
+Welcome to Noria, the home of the elves.
+The magic of nature flows through this place.
+Here, the trees are older than the kingdoms.
+The moonlight always illuminates this forest.
+I feel the peace that emanates from this land.
+Noria, the green jewel of the continent.
+A place where magic and life are one.
+This is the beginning of the path for every elf.
+Elven architecture is simply beautiful.
+The air here is pure and full of energy.
+
+;--- Block 2: Chaos & Creation (Chaos Goblin) ---
+A visit to the Chaos Goblin, to try my luck.
+I hope the Chaos Machine is in a good mood today.
+To create wings or to upgrade an item? A great dilemma.
+The Goblin's forge is the heart of Noria.
+Success in the combination requires faith.
+The sound of success in the machine is music.
+Many treasures have been born from that cauldron.
+The Chaos Goblin knows the secrets of creation.
+I bring my jewels to try something new.
+May luck be with me in the combination.
+
+;--- Block 3: The Inhabitants & their Environment ---
+The elves of Noria are graceful and wise.
+The Potion Girl here has natural remedies.
+The elven guards are formidable archers.
+The elven people live in harmony with the forest.
+Their clothes imitate the colors of nature.
+They are a reserved but very noble people.
+The wisdom of the elven elders is deep.
+The elven artisans create the best bows.
+The hospitality of Noria is quiet and sincere.
+A deep respect for life is breathed here.
+
+;--- Block 4: The Fauna of the Enchanted Forest ---
+The Goblins look like mischievous children.
+Watch out for the sting of the Chain Scorpion.
+The Elite Goblins are surprisingly strong.
+The Stone Golems look like living statues.
+You have to move quickly among the Forest Monsters.
+The Agon is a strange and powerful creature.
+Even the monsters here seem magical.
+The Goblins are not a great threat.
+The key to defeating the Golems is patience.
+The fauna of Noria is part of its balance.
+
+;--- Block 5: Geography & Places of Interest ---
+The wooden bridges connect the entire city.
+The river that crosses Noria has crystal clear water.
+The giant mushrooms illuminate the path at night.
+The city is built in the great trees.
+I like to meditate near the waterfall.
+The path to the east leads to dangerous areas.
+The roots of the trees are like paths.
+Noria is a safe haven for travelers.
+Every tree here seems to have its own soul.
+The design of the city is a work of art.
+
+;--- Block 6: Activity of the Adventurers ---
+Many come here looking for the Chaos Goblin.
+I see many young elves starting their journey.
+This is a good place to form a party.
+The forest is ideal for the first levels.
+Warriors come here to look for bows for their elves.
+You can feel the excitement near the Chaos Machine.
+People come from all over the continent to Noria.
+A perfect place to learn how to use a bow.
+Collaboration between races is common here.
+Many seek the blessing of the elves.
+
+;--- Block 7: Nostalgia & Feelings ---
+The tranquility of Noria is incomparable.
+This place reminds me of the beauty of the world.
+The sound of the leaves is the music of the forest.
+Time seems to pass more slowly here.
+I feel a deep connection with this place.
+Noria is proof that magic exists.
+It is a refuge for the tired soul.
+The beauty of this place inspires anyone.
+A place where nature embraces you.
+I hope Noria never loses its charm.
+
+;--- Block 8: Tips & Wisdom of the Forest ---
+Don't underestimate a Goblin, they attack in groups.
+The scorpion's venom is dangerous, be careful.
+Talk to the elves, you will learn a lot.
+The Chaos Goblin sometimes fails, don't be discouraged.
+Respect the forest and the forest will respect you.
+The best defense for an elf is distance.
+Longbows are ideal for these forests.
+Don't go too deep if you don't know the way.
+Patience is an elven virtue.
+Observe nature, she will teach you.
+
+;--- Block 9: The Magic of Nature ---
+The power of the earth is felt in my feet.
+Arrows imbued with magic are more effective.
+My healing power comes from this land.
+The spirit of the forest protects me.
+The buffs of an elf are a blessing.
+I can summon creatures to help me.
+The magic of nature is the purest.
+My connection with the elements is very strong here.
+The forest provides me with everything I need.
+The arrow and I are one in this place.
+
+;--- Block 10: Atmospheric & Final Phrases ---
+May the starlight illuminate your path.
+The knowledge of the ancients is in the wind.
+Noria will always welcome those with a pure heart.
+May your arrows always hit their target.
+Harmony is the greatest lesson of Noria.
+A good place to find inner peace.
+The legacy of the elves will last forever.
+May nature give you its blessing.
+I hope this forest remains intact for centuries.
+Remember the beauty of Noria in your travels.
+
+#MAP_3,12
+;--- Block 1: The Fortress of Ice ---
+The icy wind of Devias never ceases.
+This city is a bastion against the eternal winter.
+The cold here tests even the strongest.
+There is always fresh snow on the rooftops.
+Devias, the northern frontier of the continent.
+It takes courage to settle here.
+The sunlight is weak in these lands.
+The silence of the snow covers everything.
+A place forged by ice and war.
+The walls protect us from the beasts.
+
+;--- Block 2: The Heart of the Guilds ---
+The Guild Master's office is always busy.
+The most powerful guilds are born here.
+A good guild is a family in these lands.
+I am looking for brave people to join my guild.
+The loyalty of a guild is forged in the cold.
+The guild flags wave with pride.
+You can breathe the tension of the clan wars.
+The strategies of the Castle Siege are planned here.
+A guild leader must be strong and fair.
+Unity is strength against the cold and the enemies.
+
+;--- Block 3: The Creatures of Ice ---
+Be careful, I've seen Yeti tracks nearby.
+The Worms emerge from the snow without warning.
+The Ice Queen is the sovereign of this wasteland.
+The Elite Yetis are incredibly strong.
+You have to move carefully, the Worms attack from below.
+The breath of the Ice Queen freezes the soul.
+The Yetis are not slow, they are powerful.
+The skin of those beasts must be very thick.
+Defeating the Ice Queen is a heroic feat.
+The ice monsters are immune to the cold.
+
+;--- Block 4: Geography & Icy Landscapes ---
+The ice ramps are slippery and dangerous.
+The northern exit leads to the fearsome LostTower.
+The snowfields are a perfect battlefield.
+I like to watch the blizzard from the walls.
+There are ice caves that few dare to explore.
+The landscape is desolate, but it has its beauty.
+Getting lost in this blizzard is certain death.
+The city is the only safe area for miles.
+The icy peaks seem to touch the sky.
+The reflection of the moon on the snow is spectacular.
+
+;--- Block 5: Survival & The Challenge ---
+A good set with ice resistance is vital here.
+The cold drains stamina faster.
+You have to keep moving to avoid freezing.
+Every expedition outside the city is a risk.
+Survival here makes you stronger.
+This climate is not for the weak of spirit.
+The fire of the tavern is a true refuge.
+Hot food and a drink replenish your strength.
+Many have perished trying to conquer Devias.
+Victory against this environment is a daily achievement.
+
+;--- Block 6: Tension & Combat (PvP) ---
+Devias is no man's land, watch your back.
+The duels here are fast and brutal.
+Many PKs lurk on the outskirts of the city.
+The white snow is often stained red.
+A perfect place to test your strength against others.
+The city exit is an ambush zone.
+Here, trust is earned with the sword.
+The honor of a duel in the snow is unique.
+I have seen great warriors fall in these fields.
+The law of the strongest prevails in the blizzard.
+
+;--- Block 7: Nostalgia & Feelings ---
+I remember the first time I saw it snow in Devias.
+The loneliness of this place is overwhelming.
+The sound of the wind is the only song here.
+There is a strange peace in the midst of so much danger.
+This place teaches you the true meaning of resilience.
+The camaraderie of the tavern is the best part of Devias.
+The warmth of home was never so appreciated.
+The beauty of an aurora borealis on a frozen night.
+This is not a place to stay for long.
+Devias leaves a mark that is never forgotten.
+
+;--- Block t8: Tips & Warnings from the North ---
+Always carry an escape scroll with you.
+Don't stray too far from the city if you're alone.
+Yetis can appear out of nowhere in the snow.
+Form a party before going to the farther spots.
+Repair your armor, the cold wears it out.
+Life potions freeze if you don't use them. (Joke)
+Visibility is low during blizzards.
+A good shield is your best friend against Yetis.
+Learn to use the terrain to your advantage.
+The guild is your best protection here.
+
+;--- Block 9: The Adventurer's Perspective ---
+This place is a real testing ground.
+Conquering Devias is a necessary step to grow.
+The heat of battle keeps me warm.
+I'm looking for the items that only drop in these lands.
+My goal is the top of the LostTower.
+Every monster defeated is a victory against the cold.
+My strength is measured against the dangers of Devias.
+There is no fear, only determination.
+This is the place where the boys are separated from the men.
+I came to Devias to forge my own destiny.
+
+;--- Block 10: Atmospheric & Final Phrases ---
+The night in Devias is long and full of dangers.
+It is rumored that there is a secret passage under the ice.
+The legacy of those who fell here inspires us.
+May your inner fire never go out.
+Strength is not in the armor, but in the spirit.
+One day, spring will come to Devias. Or maybe not.
+The silence of the snow holds many secrets.
+I toast to those who dare to challenge the winter.
+May luck be with you in the fields of ice.
+Until the next blizzard, adventurer.
+
+; ... (You can add more maps like LostTower (MAP_4 or MAP_7), Atlans (MAP_7 or MAP_8), etc.)

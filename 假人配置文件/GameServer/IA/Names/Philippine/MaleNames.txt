@@ -1,0 +1,34 @@
+; Chinese Male Names (Pinyin)
+; One name per line
+
+Jose
+Juan
+Pedro
+Luis
+Mario
+Paolo
+Carlo
+Angel
+Raul
+Marco
+Diego
+Elmer
+Jaime
+Rico
+Arnel
+Noel
+Rodel
+Jomar
+Romel
+Ramon
+Oscar
+Felix
+Edgar
+Romeo
+Dante
+Erwin
+Brian
+Ryan
+Mark
+John
+Kevin

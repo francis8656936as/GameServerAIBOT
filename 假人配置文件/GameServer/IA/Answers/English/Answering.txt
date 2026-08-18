@@ -1,0 +1,238 @@
+#GREETING
+hello
+hi
+hey
+sup
+what's up
+greetings
+morning
+hey there
+howdy
+o/
+>>>
+Hello, {player_name}!
+What's up, {player_name}?
+Greetings, {player_name}!
+Finally someone says hi!
+Hey hey, {player_name}!
+Good to see you, {player_name}!
+Howdy, {player_name}!
+Here to farm or to die?
+Speak straight, {player_name}!
+Took you long enough to talk!
+
+#FAREWELL
+bye
+see ya
+i'm out
+later
+logging off
+closing
+leaving
+take care
+ciao
+goodbye
+>>>
+Take care, {player_name}!
+See you around, {player_name}.
+Good luck, {player_name}!
+Until next time, {player_name}.
+Don’t forget to reset before logging out.
+Safe journey, {player_name}.
+Leaving already... classic.
+Hope you return with bless.
+Don’t die without PK, {player_name}.
+You're leaving, {player_name}!
+
+#SLANG
+what's up
+wassup
+yo
+sup dude
+how you doing
+whatcha up to
+yo bro
+where you at
+chillin
+just joined
+>>>
+All good, {player_name}.
+Farming as always, {player_name}.
+Haha, what’s up with you?
+Cousin? I’m right here, {player_name}!
+What am I up to? Killing mobs.
+Just chillin' in Devias.
+Reporting in, bro!
+Grinding hard as always.
+Going full reset mode.
+Same as always, just surviving.
+
+#TRADE
+sell
+buy
+trade
+offer
+market
+bless
+chaos
+jewel
+zen
+deal
+>>>
+Someone have {item_required}?
+Need {item_required}, have {item_reward}!
+{item_required} wanted, {item_reward} offered!
+Trade your {item_required} here!
+Quick trade: {item_required} -> {item_reward}
+
+
+#HELP
+help
+how to
+stuck
+where to go
+reset
+level up
+doubt
+bug
+problem
+issue
+>>>
+Stuck, {player_name}?
+Reset with faith, {player_name}.
+The guide is in your heart... or /post.
+To level up, kill something that doesn’t kill you.
+Ask the admins for help, {player_name}.
+I’m just a user... {player_name}.
++51917039407 is the Admin's WhatsApp.
+Ask without fear, {player_name}.
+Go to MU’s discord, {player_name}.
+You can look for the Admin on the website.
+What’s the issue, {player_name}?
+
+#JOKES
+joke
+funny
+haha
+xD
+that was good
+you’re funny
+lol
+clown
+laugh
+meme
+>>>
+A joke? Only if it’s funny, {player_name}.
+That one was good, {player_name}!
+Haha, made me laugh more than Kundun.
+Clown detected, {player_name}.
+You’re too funny, {player_name}!
+Respect serious users, please.
+If you want laughs, go to the circus, {player_name}.
+That was kind of funny, {player_name}.
+Now it’s your turn to tell one, {player_name}.
+Devil Square-level comedy!
+Lol face, {player_name}.
+
+#GUILD
+guild
+clan
+alliance
+invite
+recruiting
+my team
+i want in
+i join
+invite me
+>>>
+Looking for a clan? Mine could work.
+Talk to the GM... if you find them.
+Join our cause... literally.
+We recruit only the strong.
+Looking for a guild then?
+I’ll tell the clan leader.
+Why don’t you make your own, {player_name}?
+Does your guild host events, {player_name}?
+Bring jewels and you're in.
+I’m not the guild leader, {player_name}.
+
+#EVENT
+event
+invasion
+devil square
+blood castle
+chaos castle
+ilusion temple
+white wizard
+golden dragon
+selupan
+kundun
+>>>
+Let’s go to the event, {player_name}!
+There’s more action on my map than at the event.
+Which event? The one you’ll lose?
+I always win events, {player_name}!
+Go alone to the event like a champ, {player_name}.
+I can’t go, I’m missing a set.
+Why don’t you go solo?
+Some users go to events without talking.
+Confirmed event: but I don’t feel like going!
+The only event today... my comeback, {player_name}!
+
+#PK
+pk
+killer
+murder
+pvp
+got killed
+got dropped
+hit me
+got deleted
+die
+>>>
+They killed you? Welcome to real MU.
+I only die out of courtesy.
+If you're a newbie, just run.
+It wasn’t me... but I wish it was.
+Legal PK, call it rustic justice.
+You got dropped? Time to train, {player_name}.
+Why not train more, {player_name}?
+Next time, use wings. Or luck.
+Haha chicken, better run.
+Let’s avenge you! Or watch you die again.
+
+#NOOB
+noob
+newbie
+just joined
+who are you
+are you new
+player newbie
+low reset
+weak
+my first day
+beginner
+>>>
+Noob? Nah... limited edition.
+You're the one who can't even combo.
+It’s okay newbie, go level up.
+Why don’t you level up in secret?
+Avoid dying too much, newbie.
+Where are you from, {player_name}?
+What MU did you play before, {player_name}?
+If you know nothing, contact the Admin.
+First go level up or find a party.
+I was a newbie too not long ago, {player_name}.
+
+#GENERAL
+>>>
+What was that, {player_name}?
+Interesting what you said, {player_name}.
+That’s life in MU, right {player_name}?
+Nice phrase, {player_name}!
+That made me laugh, {player_name}.
+Hadn't thought of it that way.
+You’re right, {player_name}.
+That’s how you talk, {player_name}!
+That comment deserved a bless.
+Deep thoughts, {player_name}.

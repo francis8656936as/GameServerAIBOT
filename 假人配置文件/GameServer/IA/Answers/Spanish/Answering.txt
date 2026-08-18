@@ -1,0 +1,257 @@
+#GREETING
+hola
+hello
+ola
+habla
+que tal
+saludos
+wenas
+qué tal
+holis
+hey
+>>>
+¡Hola, {player_name}!
+¿Qué tal, {player_name}?
+¡Saludos {player_name}!
+¡Al fin alguien saluda!
+Hey hey, {player_name}!
+¡Qué bueno verte, {player_name}!
+¡Holis, {player_name}!
+¿Vienes a farmear o a morir?
+¡Habla directo, {player_name}!
+¡Ya era hora que hables!
+
+#FAREWELL
+chao
+me quito
+hasta luego
+bye
+nos vemos
+cierro
+me retiro
+me salgo
+hablamos
+adios
+saco la vuelta
+me jalo
+>>>
+¡Cuídate, {player_name}!
+Nos vemos {player_name}.
+¡Suerte {player_name}!
+Hasta la próxima {player_name}.
+No olvides resetear antes de salir.
+Buen viaje, {player_name}.
+Ya se va... clásico.
+Ojalá regreses con bless.
+No mueras sin PK, {player_name}.
+¡Te vas {player_name}!
+
+#SLANG
+como estas
+qué fue primo
+en que estas
+habla causa
+que fue manco
+que hay loco
+que cuentas
+dime algo
+que haciendo
+donde andas
+que haces bateria
+>>>
+Todo tranqui, {player_name}.
+Aquí farmeando {player_name}.
+Jajaja, qué fue contigo.
+¿Primo? ¡Acá estoy, {player_name}!
+¿En qué estoy? Matando bichos.
+Tranqui {player_name}, tú sabes.
+¡Habla causa, reportándome!
+Full leveleo, {player_name}.
+Metiéndole duro al reset.
+Nada nuevo, sobreviviendo.
+En los pies {player_name}.
+Recién llego bro {player_name}.
+
+#TRADE
+vendo
+cambio
+compro
+trade
+bless
+chaos
+jewel
+zen
+negocio
+oferta
+>>>
+¿Estás vendiendo o solo spameando?
+¿A cuánto las joyas, {player_name}?
+Cambio mi fenrir {player_name}
+Negocia limpio, no estafes.
+Yo también busco jewel, {player_name}.
+Te puedo vender mi arma, {player_name}.
+Vendo joyas {player_name}.
+Compro respeto, pero nadie lo ofrece.
+¿Y si mejor me das todo gratis?
+Ofrece o calla, {player_name}.
+
+#HELP
+ayuda
+como jugar
+nose
+donde ir
+reset
+subir lvl
+duda
+bug
+problema
+inquietud
+error
+>>>
+¿Te quedaste pegado {player_name}?
+Resetea con fe, {player_name}.
+La guía está en tu corazón... o en /post.
+Para subir lvl, mata algo que no te mate.
+Pide ayuda a los admins {player_name}.
+Yo solo soy un usuario...{player_name}.
++51917039407 es el whatsapp del Admin.
+Pregunta sin miedo,{player_name}.
+Anda al discord del MU {player_name}.
+En la web puedes buscar al Admin.
+Cuál es el problema {player_name}?.
+
+#BROMAS
+chiste
+broma
+jaja
+xD
+que gracioso
+te pasaste
+eres comico
+te vacilas
+payaso
+risa
+lol
+chascarrillo
+chasqarillo
+>>>
+¿Un chiste? Solo si es gracioso, {player_name}.
+¡Ese fue bueno, {player_name}!
+Jajaja, me hiciste reír más que Kundun.
+Payaso detectado {player_name}.
+¡Te pasaste de gracioso, {player_name}!
+Pido respeto para los usuarios serios.
+Si quieres risa anda al circo {player_name}.
+Eso estuvo medio gracioso {player_name}.
+Ya, pero cuenta uno tú ahora, {player_name}.
+¡Comedia nivel Devil Square!
+Cara de Lol {player_name}.
+
+#GUILD
+guild
+clan
+alianza
+inviten
+reclutan
+mi gremio
+quiero entrar
+me uno
+invitar
+>>>
+¿Buscas clan? El mío es puede ser.
+Habla con el GM... si lo encuentras.
+Únete a nuestra causa... literal.
+Reclutamos, pero solo a los fuertes.
+¿Buscan un Guild entonces?
+Le comentarie al lider de Clan.
+¿Por que no creas tu Clan {player_name}?
+¿Tu guild hace eventos {player_name}?
+Si traes joyas, te aceptamos.
+Yo no soy el lider del guild {player_name}.
+
+#EVENTO
+evento
+invasion
+event
+devil square
+blood castle
+chaos castle
+ilusion temple
+white wizard
+evento activo
+medusa
+medussa
+golden dragon
+selupan
+kundum
+>>>
+¡Vamos al evento, {player_name}!
+En mi mapa hay más acción que en eventos.
+¿Qué evento? ¿Para que pierdas?
+¡Yo siempre gano en los eventos {player_name}!
+Anda solo al evento como varon {player_name}.
+No puedo ir al evento me falta set.
+¿Por qué no vas solo al evento?
+Hay usuarios que van a los eventos sin hablar.
+¡Evento confirmado: pero no quiero ir!
+El único evento hoy...¡mi regreso, {player_name}!
+
+#PK
+pk
+asesino
+matar
+me mataron
+me bajaron
+pvp
+killer
+me tumbaron
+me deletearon
+muere
+>>>
+¿Te mataron? Bienvenido al verdadero MU.
+Yo solo muero por cortesía.
+Si eres novato no luches, solo corre.
+No fui yo... aunque me hubiera gustado.
+PK legal, llámalo justicia rústica.
+¿Te bajaron? Toca entrenar, {player_name}.
+¿Por qué no entrenas más {player_name}?
+La próxima, usa alas. O suerte.
+Jajaa pollito, mejor huye.
+¡Vamos a vengarte! O a verte morir de nuevo.
+
+#NOOB
+noob
+nuevo
+recien entro
+noobazo
+quien eres
+eres bot
+jugador nuevo
+novato
+tienes bajo reset
+tienes lag
+mi primer dia
+>>>
+¿Noob? No… soy versión limitada.
+Manco tú, que ni sabes usar combo.
+Esta bien novato, sube de nivel.
+¿Por qué no subes de nivel escondido?
+Evitar que te maten mucho noob.
+¿De dónde vienes {player_name}?
+¿Qué mu jugabas {player_name}?
+Si no sabes nada, contacta al Admin.
+Primero subo de nivel o busca Party.
+Yo fui novato hace unos días {player_name}.
+
+#GENERAL
+>>>
+¿Y eso qué fue, {player_name}?
+Interesante lo que dices, {player_name}.
+Así es la vida en MU, ¿no {player_name}?
+¡Qué buena frase, {player_name}!
+Eso me hizo reír, {player_name}.
+No lo había pensado así.
+Tienes razón, {player_name}.
+¡Así se habla, {player_name}!
+Ese comentario mereció un bless.
+Profundo lo tuyo, {player_name}.

@@ -1,0 +1,35 @@
+; Spanish Male Names
+; One name per line
+; Lines starting with ; or # are comments
+
+Juan
+Pedro
+Luis
+Raul
+Hugo
+Jose
+Jesus
+Mateo
+Tomas
+Lucas
+Mario
+Pablo
+Diego
+Marco
+Jorge
+Angel
+Oscar
+Felix
+Ramon
+David
+Carlos
+Julio
+Leon
+Abel
+Ruben
+Ivan
+Cesar
+Alejo
+Bruno
+Blas
+Elias

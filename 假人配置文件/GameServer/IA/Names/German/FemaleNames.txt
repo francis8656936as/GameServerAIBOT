@@ -1,0 +1,27 @@
+; German Female Names
+; One name per line
+
+Anna
+Emma
+Lena
+Marie
+Lisa
+Nina
+Greta
+Petra
+Katja
+Heike
+Helga
+Erika
+Ilse
+Ruth
+Inge
+Elke
+Sonja
+Karin
+Edith
+Beate
+Luisa
+Hanna
+Bella
+Frida

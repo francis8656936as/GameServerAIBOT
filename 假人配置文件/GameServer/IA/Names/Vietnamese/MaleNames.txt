@@ -1,0 +1,34 @@
+; Chinese Male Names (Pinyin)
+; One name per line
+
+Minh
+Tuấn
+Hùng
+Long
+Cường
+Khôi
+Quân
+Hải
+Đức
+Kiên
+Hoàng
+Bình
+Phúc
+Thịnh
+Trung
+Khang
+Nhật
+Thành
+Toàn
+Dũng
+Phong
+Bảo
+Thiên
+Khải
+Tâm
+Tài
+An
+Vinh
+Ngọc
+Lâm
+Nam

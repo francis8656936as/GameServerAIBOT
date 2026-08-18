@@ -1,0 +1,34 @@
+; Chinese Male Names (Pinyin)
+; One name per line
+
+João
+José
+Pedro
+Paulo
+André
+Bruno
+Lucas
+Diego
+Tiago
+Vitor
+Rui
+Hugo
+Nuno
+Mário
+Davi
+Igor
+Caio
+Enzo
+Kauê
+Léo
+Raul
+Yuri
+Kaio
+Dário
+Fábio
+Túlio
+Lúcio
+Dinis
+Abel
+César
+Luís

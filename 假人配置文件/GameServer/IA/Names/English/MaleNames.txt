@@ -1,0 +1,34 @@
+; English Male Names
+; One name per line
+
+John
+Paul
+Mark
+Luke
+Adam
+Ryan
+Jack
+James
+Alex
+Owen
+Noah
+Liam
+Evan
+Cole
+Jake
+Eric
+Sean
+Kyle
+Carl
+Dean
+Joel
+Jude
+Seth
+Ross
+Drew
+Chad
+Brad
+Todd
+Troy
+Wade
+Kent

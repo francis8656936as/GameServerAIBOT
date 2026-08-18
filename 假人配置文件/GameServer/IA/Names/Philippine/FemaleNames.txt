@@ -1,0 +1,32 @@
+; Chinese Female Names (Pinyin)
+; One name per line
+
+aria
+Rosa
+Ana
+Liza
+Angel
+Reyna
+Grace
+Jenna
+Lea
+Sarah
+Jane
+Rica
+Ruby
+Joana
+Diana
+Rita
+Elena
+Carla
+Sofia
+Laura
+Paula
+Marta
+Joyce
+Faith
+Hope
+Mary
+Emma
+Gina
+Lisa

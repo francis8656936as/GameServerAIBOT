@@ -1,0 +1,24 @@
+; Chinese Female Names (Pinyin)
+; One name per line
+
+Maria
+Ana
+Sofia
+Laura
+Joana
+Inês
+Rita
+Alice
+Lúcia
+Clara
+Diana
+Sara
+Júlia
+Luísa
+Marta
+Paula
+Lara
+Lívia
+Célia
+Vera
+Ester

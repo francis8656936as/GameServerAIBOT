@@ -1,0 +1,21 @@
+; Japanese Female Names (Romaji)
+; One name per line
+
+ゆい
+めい
+りん
+みお
+ゆな
+さな
+ひな
+かな
+まい
+あい
+えみ
+あみ
+さき
+まお
+ゆり
+りこ
+ことね
+みく

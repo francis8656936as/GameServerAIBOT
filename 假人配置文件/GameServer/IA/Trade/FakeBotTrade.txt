@@ -1,0 +1,17 @@
+// SECTION 0
+0 ricardo Ricardo 100
+1 ricky Ricky 100
+2 Bot0401 Han26 100
+end
+
+// SECTION 1
+0 14 16 0 0 0 0 0 0
+1 14 14 0 0 0 0 0 0
+2 14 13 0 0 0 0 0 0
+end
+
+// SECTION 2
+Ricardo 12 15 0 0 0 0 0 0 0 0
+Ricky 14 16 0 0 0 0 0 0 0 0
+Han26 12 15 0 0 0 0 0 0 0 0
+end

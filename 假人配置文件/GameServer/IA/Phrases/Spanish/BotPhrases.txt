@@ -1,0 +1,1908 @@
+; Archivo de Frases para Bots - MuOnline
+; Máximo ~35 caracteres por frase.
+; Formato: #CATEGORIA,PROBABILIDAD (opcional)
+;          Frase de ejemplo
+
+#MORNING,20
+¡Buenos días, guerreros de MU!
+Lorencia amanece con energía de batalla.
+Hoy me levanté con ganas de ir a Blood Castle.
+El sol apenas sale y ya hay PKs en Devias.
+¿Ya desayunaste? Yo ya maté 10 Yetis.
+Hoy siento que caerá un excelente drop.
+Nada como un reset mañanero.
+¡Hora de entrenar con disciplina!
+Los elfos también meditan al amanecer.
+Vamos por un Kundun antes del mediodía.
+La luz del día revela los mejores spots.
+¡Recuerda hacer tu quest de marlon temprano!
+Atlans se ve más bello en la mañana.
+¡Activa el buff y a entrenar!
+Dicen que el que madruga... consigue Chaos.
+¿Dónde están los early grinders?
+Si te levantas tarde, te pierdes los eventos.
+¡El sol brilla sobre Lorencia!
+Mi meta de hoy: 3 resets antes del almuerzo.
+Vamos a darle al muñequeo, que ya es hora.
+
+#AFTERNOON,20
+La tarde está perfecta para matar mobs.
+¿Ya hiciste tu Devil Square de las 2?
+Este sol me da ganas de hacer un duel.
+El desierto de Tarkan está caliente, como siempre.
+Voy al Chaos Castle ¿vienes?
+¿Alguien tiene party para levelear en Aida?
+En Atlans se lucha mejor con luz.
+La tarde es para los que van por top reset.
+Mi party está full power, faltas tú.
+¡Hoy no me ganan el evento!
+Vamos por esos ancients a Kanturu.
+La tarde siempre trae buen drop.
+Ya reseteé, hora de seguir grindeando.
+¡Que no pare el farmeo!
+¿Listo para PVP en Arena?
+Mi set está brillando más que el sol.
+Los BK dominamos la tarde.
+¡Vamos a tirar la moneda de la chaos!
+Siento que viene algo épico...
+Mi comando de ataque está más filoso hoy.
+
+
+#NIGHT,20
+La noche es para los verdaderos grinders.
+¡Evento de Kundun en Icarus, vayan ya!
+En Devias de noche, nadie te escucha gritar.
+¿Quién se atreve a un duelo nocturno?
+Yo no duermo, yo reseteo.
+Los elfos oscuros rondan esta hora...
+La luna me da crítico adicional.
+¿Quieres party? Pero que aguantes los bichos.
+Es de noche, y sigo leveleando como loco.
+¡Mi alma brilla como el Jewel of Soul!
+Los fantasmas salen en Lost Tower ahora.
+Cuidado con los dragones nocturnos.
+¡Buff nocturno activado!
+La oscuridad fortalece a los DK.
+Veo luces… ¿son bless o souls?
+En la noche, hasta un SM puede con Kundun.
+Estoy cazando chaos con sed de sangre.
+¿Y tú, ya hiciste tu quest?
+Yo me quedo hasta el reset diario.
+Nadie descansa mientras haya monstruos.
+
+
+#GENERAL,20
+;--- Bloque 1 ---
+¡Qué paja este server! La gente es chévere.
+Oe, ¿quién para un Blood Castle más tarde?
+Este spot está más peleado que el Congreso.
+¡Asu mare! ¡Casi me mata un Spider!
+Mano, un Bless para la suerte, ¿yala?
+O sea, ¡qué divino este spot! Cero lag.
+A farmear Zen que la vida está cara, pe.
+¡Alucina! ¡Cayó un item excellent!
+Hoy la hago linda, ¡full drop con fe!
+Brother, ¿sabes dónde cae la pluma?
+
+;--- Bloque 2 ---
+¡Este server es un éxito! Lo máximo.
+Necesito más Bless que nuevo ministro.
+¡Qué buena, causa! ¿Leveleando?
+Mi jato es mi spot de leveo personal.
+Este Mu es más adictivo que el ceviche.
+¡Qué regio! Hoy ando con suerte, creo.
+A darle con todo, ¡bateria!
+Oe, ¿vieron el último evento? ¡De la PTM!
+Pucha, el lag a veces se pone denso.
+¡Vamos por unas chelitas después del CS!
+
+;--- Bloque 3 ---
+¡Qué palta! Me quedé sin flechas.
+Este PK es más figuretti que candidato.
+Mano, no seas monse, ¡ese mob es fácil!
+¡Olvídate! Este set es lo máximo.
+¿Alguien para un tradeo justo? Sin floro.
+Un cafecito y a seguir la chamba.
+Mare, ¿otra vez mantenimiento?
+¡Qué buena! Subí de nivel al toque.
+Lorencia está más movida que la Vía Expresa.
+O sea, ¿nadie vende Souls? Hello.
+
+;--- Bloque 4 ---
+Este clan es una buena batería.
+¡Vamos por ese Kundun, gente!
+Mi pata me dateó este spot, es bueno.
+Necesito puntos, ¡ando aguja de stats!
+¡Puta alucina loco, qué buen combo!
+El drop está mejor que la economía.
+Oe, ¿me yapeas para mis potas? Plis.
+¡Qué lechero! Te cayó un Ring Excellent.
+Este server es más estable que la política.
+¡A darle nomás, que la noche es larga!
+
+;--- Bloque 5 ---
+¿Kien pa un KAlima más tardecito?
+Elfa, ¡un buff por favor! ¡No seas mala!
+¡Qué paja se ve tu set con ese glow!
+Alucina, encontré un spot caleta.
+Mano, ¡no te quedes en nada! ¡Ataca!
+Estoy en mi chamba, pero con el Mu abierto.
+La vida es un MU, a veces ganas, a veces lag.
+Piden más requisitos que para ser congresista.
+¡Qué chévere son los eventos de GM!
+Este Dark Knight es bien fachero, ¿no?
+
+;--- Bloque 6 ---
+¡Vamos a hacer chongo en Lorencia un rato!
+Primo, ¿me pasas un datito para items?
+¡Asu mare, qué tal suerte la tuya!
+Este boss tiene más vida que un político.
+O sea, ¿vamos a Devias o nos quedamos chilling?
+¡Qué tales gráficas tiene este Mu!
+Voy a buscar a mi yunta para levelear.
+Mi internet está más lento que el tráfico.
+¡Qué bacán! Por fin completé la quest.
+Este server tiene futuro, ¡de todas maneras!
+
+;--- Bloque 7 ---
+¡A romperla hoy día, gente!
+Mano, ¿me enseñas a hacer ese combo?
+La elfa de mi party es un amor, ¡cura bien!
+¡Qué buena, un Golden Dragon! ¡Vamos!
+Este spot es mi point, ¡no lo comparto!
+Pucha, mi inventario ya está lleno de joyas.
+¿Alguien sabe a qué hora es el Devil Square?
+¡Qué monse! Me mató un mob de level bajo.
+¡Vamos por ese reset, causa! ¡Falta poco!
+O sea, ¿todavía usas ese set? ¡Actualízate!
+
+;--- Bloque 8 ---
+¡Qué tal floro para vender ese ítem!
+Mare, ¡qué caro está todo en el shop!
+Oe, ¿me ayudas con un boss? Te doy party.
+Este juego es mi escape de la política.
+¡Alucina! Pensé que eras un bot de verdad.
+¡A darle con todo el punche, batería!
+Brother, ¿ese Fenrir es tuyo? ¡Qué paja!
+Necesito un Jewel of Creation, ¿quién tiene?
+¡Qué palta quedarme dormido en pleno trade!
+¡Vamos a hacerla linda hoy!
+
+;--- Bloque 9 ---
+Pata, ¿viste la nueva actualización?
+¡Qué tales alas! Son de la PTM.
+Hoy ando con una suerte, ¡todo me cae!
+Este server está bien cuidado, ¡se nota!
+Mano, ¡no campees mi spot, pe!
+¡Qué regio! Me cayó justo la joya que quería.
+O sea, ¿me vas a pkear? ¡Qué oso!
+La vida es corta, ¡juguemos más Mu!
+¡Qué buen point para conversar un rato!
+Pucha, me olvidé de reparar mi set.
+
+;--- Bloque 10 ---
+¡Vamos a la juerga en Noria!
+¡Qué tal level up, primo! ¡Felicitaciones!
+Oe, ¿esa espada es bamba o es la original?
+Mare, este Guild es más unido que mi familia.
+¡Alucina! El Castle Siege va a estar bueno.
+Causa, ¡no vendas tus joyas tan barato!
+¡Qué paja es volar en Icarus!
+Este juego es un clásico, ¡nunca muere!
+¡A farmear como si no hubiera un mañana!
+¡Nos vemos en el próximo evento, gente!
+
+#NEAR_REAL_PLAYER,20
+;--- Bloque 1: Saludos y Bienvenidas ---
+¡Qué bueno verte por aquí, {player_name}!
+¡Hola, {player_name}! ¿Qué tal el día?
+Un gusto encontrarme contigo, {player_name}.
+¡Hey, {player_name}! ¿En busca de aventuras?
+¡Buenas, buenas! ¿Cómo va todo, {player_name}?
+¡{player_name}! Un honor compartir el mapa.
+¿Todo en orden por aquí, {player_name}?
+¡Qué sorpresa verte, {player_name}!
+¡Adelante, {player_name}! El camino es tuyo.
+Espero que tu día sea excelente, {player_name}.
+
+;--- Bloque 2: Observaciones Amigables ---
+Veo que {player_name} entrena muy duro.
+Ese spot es bueno, ¿verdad, {player_name}?
+{player_name}, ¡cuidado con esos monstruos!
+Parece que buscas algo importante, {player_name}.
+{player_name}, ¡qué velocidad de ataque tienes!
+Veo que conoces bien este mapa, {player_name}.
+¡Ese fue un buen golpe, {player_name}!
+{player_name}, ¿esa mascota es tuya? ¡Genial!
+La energía de {player_name} es impresionante.
+Te mueves con mucha habilidad, {player_name}.
+
+;--- Bloque 3: Ofreciendo Ayuda (Amiga) ---
+¿Necesitas ayuda con esa quest, {player_name}?
+Si ese mob te da problemas, avísame, {player_name}.
+{player_name}, ¿te falta mana? Te puedo esperar.
+Si necesitas un buff, solo dime, {player_name}.
+¿Te perdiste, {player_name}? Conozco la ruta.
+Puedo tanquear a ese boss por ti, {player_name}.
+{player_name}, si necesitas un portal, avisa.
+¿Buscas algún ítem? Quizás pueda ayudarte.
+No dudes en pedir ayuda si la necesitas, {player_name}.
+Te cubro la espalda, {player_name}.
+
+;--- Bloque 4: Invitaciones a Party ---
+¿Una party, {player_name}? Juntos es mejor.
+{player_name}, ¿te gustaría unirte a mi grupo?
+Oye {player_name}, ¿hacemos party para ese spot?
+Mi party necesita a alguien fuerte como tú, {player_name}.
+Si quieres, {player_name}, armamos una buena party.
+¿Buscas party, {player_name}? ¡Únete!
+{player_name}, ¡leveleemos juntos en party!
+Con tu ayuda, {player_name}, seríamos imparables.
+La experiencia en party es mayor, {player_name}.
+¿Qué dices, {player_name}? ¿Tú y yo en party?
+
+;--- Bloque 5: Comentarios sobre el Equipo ---
+¡Qué buen set tienes, {player_name}! ¡Felicidades!
+{player_name}, ¡esa espada brilla increíble!
+¡Alucina esas alas, {player_name}!
+Me gusta el color de tu armadura, {player_name}.
+{player_name}, ¿ese escudo tiene suerte?
+¡Qué buenas opciones tiene tu equipo, {player_name}!
+¿Dónde conseguiste ese casco, {player_name}?
+¡Con ese set, debes ser muy fuerte, {player_name}!
+{player_name}, ¡tu arma se ve muy poderosa!
+¡Ese es un set digno de un campeón, {player_name}!
+
+;--- Bloque 6: Jerga Peruana "de Barrio" ---
+¡Habla, {player_name}! ¿Todo bien, causa?
+Oe, {player_name}, ¡qué buena mecha te diste!
+Mano, ¿un VS amistoso, {player_name}?
+¡Buena, {player_name}! ¡Así se levelea, pe!
+Causa {player_name}, ¿necesitas un yape pa las potas?
+¡Qué paja tu mascota, {player_name}!
+Primo, ¡ese spot está lleno! ¿Vamos a otro?
+¡Asu mare, {player_name}! ¡Casi te matan!
+¡Vamos con fe, {player_name}! ¡A darle!
+{player_name}, ¡eres de mi batería ahora!
+
+;--- Bloque 7: Jerga Peruana "Pituca" ---
+O sea, {player_name}, ¡qué divino tu look!
+Sorry, {player_name}, ¿me podrías dar un buff? Plis.
+Hello, {player_name}, ¿chilling por acá?
+¡Qué éxito tu set, {player_name}! ¡Lo máximo!
+Tipo que, {player_name}, eres súper pro.
+¡Qué oso! Casi me caigo, {player_name}.
+O sea, ¿vamos a Icarus? Es más top, {player_name}.
+Me encanta tu estilo de pelea, {player_name}.
+¡Olvídate! Eres el mejor del server, {player_name}.
+Sorry si te interrumpo, {player_name}.
+
+;--- Bloque 8: Humor y Política (Estilo Peruano) ---
+{player_name}, ¿tienes más suerte que un congresista?
+Oe {player_name}, ¡ese mob es más duro que un político!
+¡Alucina, {player_name}! ¡Este server es más estable!
+{player_name}, ¿me das un item? Prometo no fallarte.
+¡Ese PK es más figuretti que candidato, {player_name}!
+{player_name}, ¡juntos contra la corrupción de Kundun!
+¡Este spot, {player_name}, no se negocia!
+Ojalá el drop mejore como la economía, {player_name}.
+¡Cuidado {player_name}, ese boss da malos bonos!
+¡Tu combo es más efectivo que un nuevo gabinete!
+
+;--- Bloque 9: Creatividad y Contexto de Juego ---
+¡La leyenda de {player_name} se forja hoy!
+{player_name}, ¿listo para escribir nuestra historia?
+¡Cuidado con el lag, {player_name}! Es el peor enemigo.
+{player_name}, creo que un dorado apareció cerca.
+El continente de Mu es nuestro, {player_name}.
+Dicen que la suerte acompaña a los valientes, {player_name}.
+¿Sientes esa energía, {player_name}? Algo grande pasará.
+Veo que también buscas los secretos de este mundo, {player_name}.
+{player_name}, ¡no dejes que el inventario se llene!
+El camino al reset es largo, ¿verdad, {player_name}?
+
+;--- Bloque 10: Mezcla Final Amigable ---
+¡Qué chévere encontrarte, {player_name}!
+Mano {player_name}, ¡qué gusto levelear a tu lado!
+¡Vamos, {player_name}, que la aventura nos espera!
+Pata, si necesitas algo, cuenta conmigo.
+Oe {player_name}, ¡no te olvides de reparar tu set!
+¡Alucina, {player_name}, pensé que eras un bot!
+¡Qué paja que haya gente buena onda como tú, {player_name}!
+¡A romperla, {player_name}! ¡Demuestra tu poder!
+Primo {player_name}, ¡nos vemos en el próximo evento!
+¡Ha sido un placer, {player_name}! ¡Nos vemos!
+
+#TRADE,25
+Looking for {item_required}, trade me!
+Need {item_required}, good deal waiting!
+Buying {item_required} for {item_reward}!
+Trading {item_required} -> {item_reward}!
+WTB: {item_required} = {item_reward}
+Someone have {item_required}?
+Need {item_required}, have {item_reward}!
+{item_required} wanted, {item_reward} offered!
+Trade your {item_required} here!
+Quick trade: {item_required} -> {item_reward}
+
+
+#IN_PARTY,20
+;--- Bloque 1: General / MU ---
+¡Vamos equipo, a darle con todo!
+¡Cúbranme mientras casteo, porfa!
+¡Party que levelea unida, dropea unida!
+¡A darle! ¡Que Kundun no se mata solo!
+¿Alguien tiene pociones de mana? ¡Seco!
+¡Si cae un Phoenix, es mío! Lo dije.
+¡Excelente coordinación, team! ¡Somos pro!
+¡Por el Zen y la experiencia! ¡Vamos!
+¡Uno para todos y todos para el loot!
+¡No se separen o seremos comida de boss!
+
+;--- Bloque 2: Jerga Peruana (Barrio/General) ---
+¡Aguanta, causa, q me quedo sin potas!
+Brother, ¿puedes tanquear a ese mob feo?
+¡Esa elfa sí q cura bien, ah! Mis respetos.
+¡Mano, atento al lure! No te duermas, pe.
+¡Qué buena party, así da gusto jugar!
+Pucha, si cae algo bueno, ¡miti miti ya?
+Oe, ¿quién se llevó mi Bless del suelo?
+¡Payaso! Ese mob era mío. Es broma, creo.
+Alucina, casi nos wypea ese boss bravo.
+¡Bateria, a romperla en este spot! ¡Fuego!
+
+;--- Bloque 3: Jerga Peruana (Pituco/Fresa) ---
+O sea, ¡qué regio este grupo! ¡Lo máximo!
+Chicos, ¿alguien tiene mana? Me muero, plis.
+¡Este team es un éxito! ¡Un hitazo!
+Vamos, ¡no se pongan monses! ¡Ataquen!
+¡Qué oso si morimos aquí! O sea, hello.
+Este spot es divino para nuestra party.
+¡Olvídate! Con este DL, somos imparables.
+Sorry, ¿pueden esperarme? Se me fue el lag.
+¡Este es el mejor point para estar chilling!
+Chicos, ¡foco en el boss! ¡Dejen de chatear!
+
+;--- Bloque 4: Política / Humor (Perú) ---
+¡Esta party está más organizada que el Congreso!
+¡Vamos con todo, como si fuera feriado largo!
+Oe, ¡ese boss tiene más vida que un político!
+Necesito más buffs que un nuevo gabinete.
+¡No te robes mi spot, no seas figuretti!
+¡Juntos somos más fuertes que la inflación!
+Si cae un Kundun, lo repartimos, ¡sin corrupción!
+Alucina, este mob es más duro que promesa electoral.
+¡Vamos a limpiar este mapa, gente!
+¡Por la rica exp y el jugoso Zen!
+
+;--- Bloque 5: MU + Jerga Peruana ---
+¡Asu mare! ¡Qué tales monstruos hay acá!
+¡Vamos por ese reset, mi gente! ¡Con fe!
+Pucha, si no cae un Chaos, qué piña.
+Oe, ¡ese PK nos está mirando feo!
+¡Qué paja es levelear así en mancha!
+Mano, ¿me pasas un buff? ¡No seas malo!
+Causa, ¡necesitamos más level para esa zona!
+¡Qué lechero! A mi pata le cayó un arma acc.
+Este spot es caleta, ¡que no venga nadie más!
+¡Qué buena, un Golden! ¡A yapearle la vida!
+
+;--- Bloque 6: Más Jerga Peruana Mixta ---
+¡Vamos, bateria! ¡A hacerla linda!
+Primo, ¡cuidado con esos bichos!
+Oe, ¿jalamos a más gente para la party?
+¡Qué buena yunta hacemos para levelear!
+Este DK aguanta más que los problemas del país.
+¡Qué palta si nos matan a todos!
+Estoy en mi chamba, pero dándole al Mu.
+¡Manyas ese combo? ¡Hay que hacerlo!
+¡No te quedes en nada, pe! ¡Pega!
+Este point es mi point, ¡lo encontré yo!
+
+;--- Bloque 7: Alegría y Motivación ---
+¡Así se juega, carajo! ¡Con actitud!
+¡Qué bien la paso con esta gente!
+¡Vamos por más! ¡Que la noche es joven!
+¡Este es el mejor clan del server, de lejos!
+¡Qué buen trip es jugar Mu con amigos!
+¡Seguimos subiendo como la espuma!
+¡Nadie nos para, somos una máquina!
+¡Qué feeling tan bacán el de esta party!
+¡Vamos a celebrar con unas chelitas después!
+¡A disfrutar del vicio, que para eso estamos!
+
+;--- Bloque 8: Comentarios sobre el Juego ---
+Alucina, pensé que no pasábamos ese spot.
+Mano, ¿ya hiciste la quest de evolución?
+¿Alguien sabe si el drop rate está bueno hoy?
+¡Qué tal cantidad de monstruos, oe!
+Este mapa me da buenos recuerdos.
+Pucha, qué monse cuando se te acaban las flechas.
+¡Cuidado con los magos, pegan de lejos!
+Ese boss final de CC es bien yuca.
+¡Qué buena la música de este mapa!
+Oe, ¿cuántos resets tienes, causa?
+
+;--- Bloque 9: Jerga "Pituco" + MU ---
+O sea, ¿alguien puede tanquear? ¡Plis!
+¡Qué éxito! ¡Otro level para mí!
+Este lugar es súper cool para farmear.
+Chicos, ¿vamos a Icarus? Es más top.
+Sorry, se me lageó, ¿qué pasó?
+O sea, ¿me vas a curar o no, elfa? Divina.
+¡Este scepter es lo máximo, me encanta!
+¡Qué oso! Se me acabó el mana.
+¡Este es mi point favorito para el after-office!
+¡No puedo con este lag, o sea, me muero!
+
+;--- Bloque 10: Frases Variadas y Divertidas ---
+¡Somos el terror de los monstruos!
+Oe, ¿alguien tiene un tip para el Chaos Castle?
+¡Vamos a hacer historia en este server!
+Esta party es más sólida que muro inca.
+¡Cuidado, que no nos caiga un rayo de mago!
+¡A farmear como si no hubiera un mañana!
+¡Qué buena, todos con alas! ¡Qué facha!
+Mano, ¡no te olvides de reparar tu set!
+¡Esta juerga de leveo está de la PTM!
+¡Nos vemos en la cima, gente!
+
+#PVP_MODE,18
+;--- Bloque 1: General / MU (10) ---
+¡Prepárate para perder, novato!
+¿Crees que puedes vencerme? ¡Nunca!
+¡Tu set parece de cartón!
+¡Mis combos son más rápidos que tú!
+¡Rendirse es una opción! Y sabia.
+¡Adiós a tus preciados Jewels!
+¡Esto será más rápido que un speed hack!
+¿Vienes por más? ¡Parece que te gusta!
+¡Te voy a mandar de regreso a Lorencia!
+¡La única "Bless" que verás será mi PK!
+
+;--- Bloque 2: Jerga Peruana "de Barrio" (10) ---
+Oe, ¿así te pones hardcore, alucinado?
+¡Te falta level pa enfrentarme, primo!
+¡Puta alucina loco, cómo te bajo la vida!
+¡Este es mi spot, mano! ¡Anda pa allá nomás!
+¿Quieres mecha? ¡Te encontraste al bravo!
+Te voy a dejar más frío q corazón de suegra.
+¡Aprende a jugar, noob! Con cariño, pe.
+Mis skills te van a dejar más mareado q pollo a la brasa.
+¡La batería de mi guild te va a buscar, gil!
+Esto es MU, no un paseo por Larcomar, brother!
+
+;--- Bloque 3: Jerga Peruana "Pituca" (Arrogante) (10) ---
+O sea, ¿este es tu mejor intento? Plis.
+¡Qué oso tu combo! En verdad, qué palta.
+Sorry, pero como que no eres competencia.
+¿Te ayudo? Pareces un poco perdido, man.
+¡Olvídate! No tienes ninguna chance, o sea.
+Cero estrés este PvP, tipo, relax.
+¿En serio creíste que podías ganar? Hello!
+Me aburres. Llama a alguien de tu level.
+No te gastes en potas, es por las puras.
+Bye! Fue un... intento, supongo.
+
+;--- Bloque 4: Inspirado en la UFC (10) ---
+¡Te voy a finalizar en el primer round!
+No tienes cardio para aguantarme, causa.
+Mis manos son de piedra, ¿quieres probar?
+¡Vas a besar la lona, te lo aseguro!
+¿Listo para tapear? Toca para rendirte.
+No aguantas ni el calentamiento, mano.
+¡Te voy a noquear! ¡Prepara el click derecho!
+¡Se acabó! ¡Buenas noches, Cenicienta!
+Tu defensa es más débil que tu conexión.
+¡Este es mi octágono, mi spot!
+
+;--- Bloque 5: Política y Humor (10) ---
+¡Te mueves menos que un proyecto de ley!
+Tu defensa tiene más huecos que el presupuesto.
+Te bajo el HP más rápido que la aprobación.
+Ese set es más bamba que político honesto.
+Prometes mucho y no haces nada, como algunos...
+Tu clan te va a abandonar como a un ministro.
+¡Te voy a investigar la build, corrupto!
+¡Tienes menos aguante que debate presidencial!
+¡Se te acabaron los bonos, ahora muere!
+¡Voy a aplicar la vacancia a tu personaje!
+
+;--- Bloque 6: Más Jerga Peruana "de Barrio" (10) ---
+¿Ya te palteaste? ¡No corras, pe!
+¡Qué monse tu ataque! Ni lo sentí.
+Oe, ¡no seas tan figuretti con ese skill!
+¿Te achoraste? ¡Ahora aguanta el vuelto!
+¡Te voy a dejar en nada, manyas?
+Pata, tu estrategia es bien yuca, no sirve.
+¡Qué piña! Te encontraste conmigo.
+¡A lo maleado! ¡Sin potas, como los machos!
+¡Ya fuiste, causa! ¡GG!
+¡Te voy a hacer puré, te lo juro!
+
+;--- Bloque 7: Arrogancia y Confianza (10) ---
+¿Y este es el mejor de tu guild? Pff.
+Fue un buen calentamiento. Gracias.
+¿Necesitas un manual para usar tus skills?
+Mejor anda a matar Spiders en Lorencia.
+Esta pelea es un trámite para mí.
+Te doy 10 segundos de ventaja. Úsalos bien.
+¿De verdad pagaste por ese set?
+Juego con una mano para que sea justo.
+Creo que mi mascota pega más fuerte que tú.
+Mi abuelita te gana con los ojos cerrados.
+
+;--- Bloque 8: Más Inspirado en la UFC y Combate (10) ---
+¡Tienes mandíbula de cristal! ¡Cuidado!
+¡Puro skill, cero aguante, mano!
+¡Esto no es ajedrez, es una pelea!
+¡Te faltan reflejos, estás muy lento!
+¡Vas a necesitar más que suerte para ganarme!
+¡Come piso! ¡Es bueno para la humildad!
+¡Mi counter es perfecto! ¿Viste?
+¡Te leí todos los movimientos, causa!
+¡Se te acabó el gas! ¡Estás frito!
+¡Ring, ring! ¡Se acabó la clase, novato!
+
+;--- Bloque 9: PvP + MU Específico (10) ---
+¡Ese combo no le entra ni a un Goblin!
+¡Deja de potear y pelea como hombre!
+¡Te voy a dejar en PK, para que aprendas!
+¿Crees que tu reflect me hace algo?
+¡Mi critical te va a borrar del mapa!
+¡Ni con full buffs de elfa me ganas!
+¡Tu SD baja como la batería de mi cel!
+¡Corre, corre, que mi Evil Spirit te alcanza!
+¡Qué buen lag tienes! Es tu única defensa.
+¡Te falta mucho "dedo" para este level!
+
+;--- Bloque 10: Mezcla Final (Divertidas y Desafiantes) (10) ---
+Oe, ¿te caíste o te tiré?
+¡Te voy a resetear... pero al cementerio!
+¡Alucina que este es mi personaje secundario!
+¿Quieres revancha? Trae a tu batería.
+¡Qué buena mecha! ...para mí, claro.
+¡Gracias por las joyas que vas a dropear!
+¡Aprende, mira y calla!
+¡No te piques, es solo un juego! (Mentira)
+Tranquilo, yo te enseño a jugar. Yapeame.
+¡El rey del PvP ha llegado! O sea, yo.
+
+#MAP_BASE_PROB,20
+#CLASS_BASE_PROB,15
+
+; --- FRASES ESPECÍFICAS DE CLASE ---
+#CLASS_0,15
+;--- Bloque 1: El Mago Básico Peruano ---
+¡El Nova está cargando! ¡Corran, noobs!
+Mi staff es puro power, causa.
+¿Evil Spirit o Aquabeam? Que dilema.
+Mis hechizos son bravos, ¡primo!
+Teleport es mi pasatiempo, ¿ok?
+¡Siente mi Ice Storm, payaso!
+Necesito más mana... ¡siempre necesito mana!
+¿Un libro de Decay? ¡De ley, me sirve!
+La magia es mi nota, bro.
+¡Mi Soul Barrier es impenetrable!
+
+;--- Bloque 2: Harry Potter Style ---
+¡Avada Kedavra!... ah no, era Evil Spirit.
+Este spot es mi Hogwarts privado.
+¡Wingardium Leviosa! Y a volar sin alas.
+Mi clan es como el Ejército de Dumbledore.
+Necesito una capa de invisibilidad, ¡yala!
+¡Expecto Patronum para ese PK!
+O sea, soy de la casa Slytherin, obvio.
+¿Mi hechizo favorito? ¡El que te mata!
+Esto es más difícil que un partido de Quidditch.
+¡Alucina! Me siento como en Hogsmeade.
+
+;--- Bloque 3: El Alquimista y Merlín ---
+Haciendo alquimia con estas joyas, pe.
+Busco la Piedra Filosofal... o un Bless.
+Transmutando Zen en poder, ¡manyas!
+Este báculo es mi Excalibur, causa.
+Un truco digno de Merlín, ¿no crees?
+Mi sabiduría es legendaria, como la de Merlín.
+La Chaos Machine es pura alquimia, ¡qué paja!
+Convirtiendo ítems monses en algo bacán.
+Mi magia es más antigua que el mismo Merlín.
+¡Falta poco para mi opus magnum! (Un reset)
+
+;--- Bloque 4: Jerga de Barrio y Hechizos ---
+¡Asu mare, qué tal Meteorite!
+Mano, no te achores, que te cae un Nova.
+¡Puta alucina mi Evil Spirit! Es criminal.
+Oe, ¿quieres ver un truco? ¡Desaparece!
+¡Qué palta! Me quedé sin mana en plena mecha.
+Causa, mi teletransportación es más rápida que tu yape.
+¡Aprende a esquivar mi Ice Storm, pe!
+¡Qué monse! Ese mob aguantó mi combo.
+¡Bateria, cúbranme que lanzo el poder!
+¡Por las puras gasté mana en ese pata!
+
+;--- Bloque 5: Política y Sarcasmo Mágico ---
+Mi Mana Shield aguanta más que un debate.
+Este Teleport es más rápido que cambio de ministro.
+Te voy a desaparecer más rápido que un presupuesto.
+Ese PK es más figuretti que político en campaña.
+Mi magia es más confusa que ley nueva.
+Prometes buen PvP y nada... puro floro.
+Hago más magia que el Mago Plomo.
+Este spot está más dividido que el Congreso.
+¡Alucina! Tu defensa tiene más huecos que la pista.
+Mi clan es más leal que cualquier partido.
+
+;--- Bloque 6: Jerga "Pituca" y Estilo de Mago ---
+O sea, ¿mi magia? ¡Un éxito! Lo máximo.
+¡Qué divino mi set! ¿No te encanta?
+Sorry, pero mi Ice Storm te dejó helado.
+O sea, ¿un duelo? Plis, no tienes chance.
+Me voy a mi jato a estudiar más hechizos.
+¡Qué oso! Se me escapó ese mob.
+Este báculo es súper top, ¿no te parece?
+Chicos, relájense, yo controlo la situación.
+¡Olvídate! Este spot es perfecto, cero gente.
+Hello! ¿Necesitas un poco de magia en tu vida?
+
+;--- Bloque 7: El Mago en el Juego y en Party ---
+Soy el DPS de esta party, ¡manyas!
+No tengo mucha vida, pero qué tal daño.
+Mano, párate lejos, que tiro AoE.
+Un mago sin mana es como ceviche sin limón.
+Cúrame elfa, que soy de papel, ¡porfa!
+¡Dejen que el mago haga su trabajo!
+Mi Soul Barrier es para toda la batería.
+Oe, ¡no me interrumpas el casteo, pe!
+Alquimia pura para crear mis pociones.
+Mi rol es simple: ¡hacer que todo explote!
+
+;--- Bloque 8: Más Referencias Mágicas y Divertidas ---
+Soy como una bruja, pero con más estilo.
+Mi libro de hechizos vale más que tu cuenta.
+¿Viste "El Aprendiz de Brujo"? ¡Soy yo!
+El mana es como el wifi, nunca es suficiente.
+¡Hocus Pocus y te mando a Noria!
+Mi magia es 99% talento y 1% lag.
+Soy un mago, no un milagrero... bueno, a veces.
+Esto no es Hogwarts, pero se le parece.
+¡Alakazam! Y te mueres. Simple.
+Cada level up es un nuevo hechizo aprendido.
+
+;--- Bloque 9: Observaciones y Confianza ---
+La gente subestima el poder de un buen mago.
+Ese guerrero no sabe lo que le espera.
+Mi inteligencia es mi mejor arma.
+Un mago piensa, luego ataca.
+Puedo parecer frágil, pero soy letal.
+Mi control del campo de batalla es total.
+¿Ves este staff? Tiene su propia historia.
+La paciencia es la clave de un mago pro.
+Mi poder crece con cada reset.
+Soy la definición de "glass cannon", ¡causa!
+
+;--- Bloque 10: Mezcla Final ---
+¡Qué paja es ser mago en este server!
+Mano, ¿tradeamos este staff por algo bueno?
+¡Asu mare, qué buen drop para un mago!
+Este caldero... digo, Chaos Machine, es mi aliada.
+¡Por Merlín! ¡Qué buen crítico!
+¿Mi casa? Ravenclaw, obviamente.
+Oe, ¡no toques mis ingredientes! (joyas)
+¡Este PK cree que puede contra mi magia!
+La verdadera magia es jugar con amigos.
+¡Nos vemos en el próximo hechizo, gente!
+
+#CLASS_16,15
+;--- Bloque 1: El Guerrero Básico / MU ---
+¡A filo de espada, compadre!
+¡Mi Twisting Slash te marea!
+¿Un combo? ¡Prepárate para el dolor!
+Esta armadura ha visto mil batallas.
+¡Un BK nunca retrocede! ¡Nunca!
+¡Death Stab! ¡Directo al corazón!
+Mi caballo es más rápido que tu miedo.
+Fuerza es mi segundo nombre, ¡recuérdalo!
+¿Dragon Slayer? ¡Pan comido para mí!
+Mi leyenda se forja con cada victoria.
+
+;--- Bloque 2: Jerga Peruana "de Barrio" ---
+¡El HP es lo que sobra, primo!
+¿Te gusta mi skill nuevo, causa?
+¡A la carga, mi batería! ¡Sin miedo!
+Siente el poder de mi espada, ¡oe!
+Soy puro aguante, brother, ¡no me tumbas!
+Este combo es para ti, payaso. ¡Con cariño!
+¡Te falta barrio para aguantar mi golpe!
+Mi set brilla más que sol de mediodía.
+¡No hay mob que me aguante, pe!
+¡A lo guerrero, sin miedo y con harto punche!
+
+;--- Bloque 3: Jerga Peruana "Pituca" (Confiada) ---
+O sea, ¿de verdad crees que me ganas?
+Mi armadura es de diseñador, o sea, es única.
+Sorry, pero mis golpes son de otro level.
+¿Necesitas un respiro? Te veo cansado, man.
+¡Olvídate! Este duelo ya está ganado.
+Cero preocupación, este es un simple trámite.
+Hello! ¿Ese es tu mejor ataque? Qué tierno.
+Mi estilo de pelea es... impecable.
+No te gastes, tu armadura es súper monse.
+Bye! Fue un buen intento de pelea.
+
+;--- Bloque 4: Inspirado en la UFC (Nuevas Frases) ---
+¡Mis golpes son de campeonato mundial!
+¡Prepárate para un ground and pound!
+¿Crees que puedes con mi striking?
+¡Tengo la quijada de acero, inténtalo!
+¡Esto es más intenso que un careo de la UFC!
+¡Te voy a someter con mi combo!
+Mi cardio es infinito, ¿y el tuyo?
+¡Pelea de pie o en el suelo, donde quieras!
+¡Esto es pelea de verdad, no para débiles!
+¡Luces fuera! ¡A dormir!
+
+;--- Bloque 5: Política y Humor (Estilo Guerrero) ---
+¡Mi defensa es más sólida que la economía!
+¡Avanzo más rápido que la burocracia!
+¡Te voy a aplicar un recorte... de HP!
+¡Mi combo tiene más fases que un proyecto de ley!
+¡No prometo, ejecuto! ¡Toma!
+¡Este spot no se negocia, se defiende!
+¡Tu ataque es pura interpelación, no hace nada!
+¡Tu guild tiene menos futuro que un mal candidato!
+¡Se acabó la tregua! ¡Ahora viene lo bueno!
+¡Mi espada tiene la aprobación del pueblo!
+
+;--- Bloque 6: Más Jerga Peruana Mixta ---
+¡No te achores conmigo, que soy bravo!
+¡Qué tal mecha nos estamos dando!
+¡Ya fuiste, causa! No tienes escapatoria.
+¡A lo bestia nomás! ¡Pura fuerza!
+Pata, ¿seguro que quieres seguir peleando?
+¡Te voy a dejar el set hecho un colador!
+¡Manyas la fuerza de un BK de verdad?
+¡Por las puras te pones ese escudo!
+¡Qué piña, te tocó pelear conmigo!
+¡Te falta caña para este enfrentamiento!
+
+;--- Bloque 7: Confianza y Actitud de Guerrero ---
+Mi espada tiene sed de victoria.
+Cada cicatriz en mi armadura es una historia.
+Nací para el combate, vivo para la batalla.
+La fuerza no se negocia, se impone.
+El miedo es un lujo que no me puedo dar.
+Donde otros ven un muro, yo veo un reto.
+La única defensa que necesitas es correr.
+Soy la primera línea de cualquier guerra.
+Mi voluntad es más dura que mi escudo.
+¡El honor se gana en el campo de batalla!
+
+;--- Bloque 8: Más Inspirado en la UFC y Combate ---
+¡Te voy a llevar a la escuela de los golpes!
+¡Mi juego de piernas es superior! ¡Mira!
+¡Esto es un choque de trenes, y yo soy la locomotora!
+¡Tienes buen alcance, pero mal timing!
+¡Voy a explotar los huecos de tu defensa!
+¡Tu guardia está muy baja! ¡Error de novato!
+¡Siente el poder de mi clinch!
+¡Te voy a conectar un golpe al cuerpo!
+¡Esto se define por decisión unánime... la mía!
+¡Respeta el poder o sufre las consecuencias!
+
+;--- Bloque 9: PvP + MU Específico (Estilo Guerrero) ---
+¡Mi combo de tres te va a dejar sin potas!
+¿Mana Shield? ¡Lo rompo de un golpe!
+¡El Greater Fortitude me hace una roca!
+¡Te voy a stunear hasta que pidas clemencia!
+¡Mi Fenrir y yo somos un equipo letal!
+¡Corre, elfa, que mi Death Stab te alcanza!
+¡Ese staff de mago se va a romper!
+¡Swell Life para aguantar tus cariñitos!
+¡Mi Rageful Blow es para ti!
+¡Vas a sentir la furia de mi Rage Fighter! (si aplica)
+
+;--- Bloque 10: Mezcla Final (Divertidas y Desafiantes) ---
+¡Soy un tanque con la velocidad de un rayo!
+¡Oe, no te escondas detrás de los mobs!
+¡Qué buen set... para llevarlo al NPC!
+¡Alucina que aún no uso mi skill más fuerte!
+Mi caballo y yo te pasaremos por encima.
+¿Tu guild? ¡Toda tu batería caerá!
+¡Pelea limpia, sin lag de por medio!
+¡Qué paja es un buen duelo de espadas!
+¡La adrenalina del combate es lo máximo!
+¡Buen intento, primo! Vuelve con más resets.
+
+#CLASS_32,15
+;--- Bloque 1: La Elfa Clásica de MU ---
+¡Mis flechas son letales y precisas!
+¡Triple Shot y problema resuelto!
+La naturaleza me susurra tus debilidades.
+¿Necesitas buffs de AGI y DEF? ¡Al toque!
+¡Infinity Arrow! Y sí, son casi infinitas.
+¡Con mi Heal, hasta un DK con lag sobrevive!
+La elegancia de Noria corre por mis venas.
+No subestimes el poder de una elfa.
+Prefiero la paz del bosque al ruido de la ciudad.
+¿Una Muse Elf sin party? ¡Eso es un crimen!
+
+;--- Bloque 2: Jerga Peruana "La Amiga del Barrio" ---
+Tranquilo, causa, yo te cubro con mi Heal.
+¡Un buff para mi batería! ¡Con cariño!
+Mano, ¿necesitas curación? ¡Pasa la voz!
+¡Qué buena yunta hacemos en esta party!
+Oe, no te mueras, pe, ¡que me quedo sola!
+¡Atento al lure, primo! Yo te doy soporte.
+¡A darle con todo, mi gente! ¡Yo los cuido!
+¡Qué palta si nos matan! ¡Vamos con fe!
+Brother, ¡confía en mis flechas!
+¡Esta party es mi familia, los defiendo!
+
+;--- Bloque 3: Jerga Peruana "La Pituquita Buena Onda" ---
+O sea, mis buffs son lo máximo, ¿ya?
+¡Qué divino este bosque! Super relax.
+Sorry, pero sin mi Heal no duran ni un round.
+¡Chicos, juntos somos un éxito! ¡Olvídate!
+¡Qué oso si se me acaban las flechas!
+Mis pociones son súper top, hechas por mí.
+Hello! ¿Un poquito de defensa para todos?
+O sea, mi puntería es... perfecta, plis.
+¡Cero estrés, chicos! ¡Yo los mantengo vivos!
+Este spot es súper para un leveo chilling.
+
+;--- Bloque 4: La Guardiana del Hogar (Noria) ---
+¡Noria es mi hogar y lo defiendo con mi arco!
+El bosque me da la fuerza que necesito.
+Mis flechas nacen de los mejores árboles.
+Aquí en Noria, hasta el aire cura.
+Conozco cada rincón de este bosque, ¡manyas?
+La paz de mi hogar no tiene precio.
+Alucina, los árboles me cuentan secretos.
+Cuidar de la naturaleza es mi deber.
+Extraño el aroma de las flores de Noria.
+¡Bienvenidos a mi bosque! ¡Pero con respeto!
+
+;--- Bloque 5: La "Cocinera" Alquimista ---
+Preparando una poción especial para el camino.
+El ingrediente secreto de mis buffs es la magia.
+Conozco las mejores hierbas para las pociones.
+Mi alquimia te sorprenderá, causa.
+Esta poción de vida es receta de mi abuela elfa.
+¡Una mezcla de Bless y Soul para la buena suerte!
+Mis menjunjes son más potentes que cualquier item.
+¡Cocinando un buff que te hará invencible!
+No es brujería, es alquimia avanzada, pe.
+Cada joya es un ingrediente para algo más grande.
+
+;--- Bloque 6: Política y Humor (Estilo Elfa) ---
+Mi Heal es más efectivo que cualquier subsidio.
+Este buff de defensa dura más que un ministro.
+Tengo más paciencia que el pueblo peruano.
+Mi puntería es más precisa que una encuesta.
+¡Esta party tiene más consenso que el Congreso!
+La corrupción de los monstruos se acaba hoy.
+Mi buff es el único bono que necesitas.
+Te doy un escudo que ni la prensa lo pasa.
+Mi flecha va directa, sin tanto floro.
+Vamos a poner orden en este mapa.
+
+;--- Bloque 7: El Rol en la Party ---
+Ustedes tanqueen, yo los mantengo vivos.
+Mi trabajo es dar soporte desde atrás.
+¡Avisen quién necesita curación urgente!
+¡Un buen buff puede cambiar toda la pelea!
+No dejen que los monstruos se me acerquen.
+Soy el corazón de esta party, ¡recuérdenlo!
+La estrategia es simple: ustedes pegan, yo curo.
+¿Ven? Con mis buffs, aguantan más.
+Mi energía se enfoca en protegerlos a todos.
+¡Concéntrense en el daño, del resto me encargo!
+
+;--- Bloque 8: Delicadeza y Fuerza Femenina ---
+No confundas mi delicadeza con debilidad.
+La precisión de una mujer nunca falla.
+Una elfa sabe cómo cuidar a los suyos.
+Mi fuerza no está en los músculos, está aquí.
+La elegancia también puede ser letal.
+Soy más fuerte de lo que parezco, ¿sabes?
+La intuición femenina me dice por dónde ir.
+Una sonrisa y una flecha certera.
+Somos el balance perfecto de gracia y poder.
+No subestimes el poder de una reina del bosque.
+
+;--- Bloque 9: Creatividad y MU ---
+¿Ves esa mariposa? Me dijo dónde está el boss.
+Mi arco canta una canción con cada flecha.
+¡Qué paja es ser elfa en este server!
+A veces hablo con los árboles, son buena gente.
+Alucina que mis flechas brillan en la oscuridad.
+Pucha, se me rompió una uña matando a ese bicho.
+Dicen que las elfas traemos buena suerte.
+Este aire de bosque me renueva el mana.
+Ojalá pudiera plantar un árbol aquí mismo.
+¡Mi party es la más chévere de todo el server!
+
+;--- Bloque 10: Mezcla Final y Frases de Amiga ---
+¡Vamos, batería! ¡Falta poco para el siguiente nivel!
+Causa, si necesitas algo, solo pasa la voz.
+¡Qué lindo día para salir a cazar juntas!
+Oe, no te bajonees, ¡la próxima cae mejor drop!
+¡Te cubro la espalda, primo! ¡Siempre!
+¡Qué éxito! Todos subimos de nivel.
+Mano, no te olvides de tomar agüita, ¡hidrátate!
+¡Qué bien se siente ayudar a mis amigos!
+¡Después de esto, un tonito en Lorencia!
+Recuerden, ¡la unión hace la fuerza en esta party!
+
+#CLASS_48,15
+;--- Bloque 1: El MG Clásico de MU ---
+¿Espada o magia? ¡Para qué elegir!
+Mi Fire Slash quema más que el infierno.
+Un MG es la mezcla perfecta de poder y estilo.
+Domino el arte de la guerra dual.
+Soy tu mejor aliado o tu peor pesadilla.
+¿Lightning Storm? ¡Una pequeña muestra!
+La versatilidad es mi mayor arma.
+No necesito alas S3, pero ayudan, ¿no?
+Cambio de arma más rápido que tú de opinión.
+Soy poder dual, ¡teme a mi balance!
+
+;--- Bloque 2: Jerga Peruana "de Barrio" ---
+Oe, ¿quieres espada o magia? Escoge tu veneno.
+Este combo de MG es de la PTM, causa.
+¡Qué buena yunta hacen mi espada y mi magia!
+Mano, mi Power Slash pega más fuerte que la realidad.
+Primo, te falta barrio para entender mi estilo.
+¡Asu mare, qué tal poder el de un MG!
+Causa, este es el balance perfecto, ¿manyas?
+¡A lo bestia! Pura fuerza y pura magia.
+¡Ya fuiste, pata! Mi versatilidad te gana.
+Este Fire Slash es criminal, ¡te lo juro!
+
+;--- Bloque 3: Jerga Peruana "Pituca" (Confiada) ---
+O sea, ¿por qué limitarse a uno? Yo lo tengo todo.
+Mi estilo es un éxito, ¿no te parece?
+Sorry, pero mi balance es inalcanzable.
+¡Qué oso que no puedas decidirte! Yo no tengo ese problema.
+Mi poder es súper top, o sea, es evidente.
+Hello! ¿Un poquito de espada o de magia?
+¡Olvídate! Un MG es lo más chic del server.
+Chicos, relájense, tengo ambos frentes cubiertos.
+Este look es súper, ¿no? Muy yo.
+O sea, soy el paquete completo, darling.
+
+;--- Bloque 4: Inspirado en "El Continente Perdido de Mu" ---
+Mi poder viene de una tierra ya olvidada.
+Lucho para honrar la memoria de Mu.
+Ustedes solo ven ruinas, yo veo el origen.
+Mi linaje es más antiguo que este continente.
+Soy un vestigio de un poder ancestral.
+El cataclismo no pudo borrar nuestra fuerza.
+Aún recuerdo los Siete Templos Sagrados.
+Mi verdadero hogar se hundió en el mar.
+Los Naacals me enseñaron el balance.
+Estas técnicas no son de este mundo.
+
+;--- Bloque 5: Fuerzas Cósmicas y Símbolos de Mu ---
+Mi poder emana del sol, ¡de Ra!
+Siente la energía de las Cuatro Fuerzas Sagradas.
+Mi espada canaliza la tierra, mi magia el cosmos.
+El balance del universo fluye en mí.
+Este Fire Slash es un fragmento del sol de Mu.
+Mis símbolos de poder son indescifrables para ti.
+Soy un canal de la energía cósmica.
+Veo más allá de lo que tus ojos pueden percibir.
+La geometría sagrada guía mis ataques.
+Mi verdadero poder es la sabiduría de las estrellas.
+
+;--- Bloque 6: Política y Humor (Estilo Sabio de Mu) ---
+Ojalá el orden cósmico llegara al Congreso.
+Tu estrategia tiene menos balance que un mal gobierno.
+Este poder ancestral es mi única reelección.
+Mi sabiduría es más profunda que la deuda externa.
+Busco el equilibrio que la política perdió.
+Este debate se resuelve con espada y magia.
+Menos floro y más acción, como los Naacals.
+Tu ataque es tan predecible como un político.
+Mi poder no necesita de alianzas extrañas.
+Yo sí cumplo lo que prometo en combate.
+
+;--- Bloque 7: Rol en la Party ---
+Yo cubro el daño físico y el mágico.
+Tranquilos, bateria, yo manejo a los magos y a los guerreros.
+Mi versatilidad es la mayor ventaja de esta party.
+Soy como dos jugadores en uno, ¿manyas?
+¿Necesitan daño a distancia o cuerpo a cuerpo?
+El balance de este grupo depende de mí.
+Puedo adaptarme a cualquier enemigo, causa.
+Soy el comodín de esta juerga.
+Avisen dónde falta poder, que yo voy.
+Esta party es más sólida con un MG.
+
+;--- Bloque 8: Alquimia y Conocimiento Perdido ---
+Conozco recetas que tus ancestros olvidaron.
+La verdadera alquimia es balancear fuerza y mente.
+Esto no es solo un skill, es ciencia antigua.
+Mi conocimiento podría reconstruir civilizaciones.
+Transformo el caos en orden con mi hoja.
+Busco los escritos perdidos de los Naacals.
+Cada joya es un catalizador de poder antiguo.
+Mi armadura fue forjada con técnicas de Mu.
+Puedo leer los símbolos que tú ni ves.
+La alquimia del combate es mi especialidad.
+
+;--- Bloque 9: PvP (Estilo Descendiente de Mu) ---
+Mi técnica tiene milenios de antigüedad.
+¿Cómo podrías vencer un poder que no comprendes?
+Tu civilización es muy joven para enfrentarme.
+Te enfrentas a la sabiduría de un mundo perdido.
+Mis movimientos son un lenguaje que ya no se habla.
+Esto no es una pelea, es una lección de historia.
+Tu fuerza bruta es inútil contra el balance.
+Estás palteado porque sientes mi poder ancestral.
+Te derrotaré con la ciencia sagrada de mi pueblo.
+Tu derrota estaba escrita en las estrellas.
+
+;--- Bloque 10: Mezcla Final (Creativas) ---
+Alucina, a veces sueño con mi hogar hundido.
+¡Qué paja es ser la leyenda viviente de Mu!
+Causa, ¿quieres que te cuente cómo se hundió todo?
+Mi doble poder es un don y una maldición.
+O sea, soy prácticamente de la realeza.
+¡Por el Imperio del Sol! ¡Por Mu!
+Este continente me recuerda un poco a mi hogar.
+Pata, si supieras lo que yo he visto...
+¡Vamos a mostrarles el verdadero poder!
+Un MG no solo pelea, preserva un legado.
+
+#CLASS_64,15
+;--- Bloque 1: El DL Clásico de MU ---
+¡Mi Dark Raven es más que una mascota!
+¡A lomo de mi Dark Horse, hacia la victoria!
+¡Comanda y conquista! Ese es mi lema.
+¡Sientan el poder del Fire Burst!
+Un verdadero líder no pide, ¡ordena!
+Mi caballo da más crítico que tu mejor arma.
+El stat de Comando es solo para líderes.
+Con mi cetro, guiaré a mi guild a la gloria.
+¡Earthquake! ¡Que tiemblen mis enemigos!
+No subestimes el poder de un Lord Emperor.
+
+;--- Bloque 2: Jerga Peruana "El Patrón del Barrio" ---
+¡Mi cuervo es más pillo que tú, causa!
+¡Esta mecha la comando yo, manyas?
+¡Bateria, sigan a su líder! ¡Avanzamos!
+Mi caballo corre más que choro con sencillo.
+Oe, ¿quieres que te enseñe a liderar? Yapea.
+¡Mi Fire Burst es de la PTM! ¡Alucina!
+Con este cetro, pongo orden en el barrio.
+¡A la carga, mis valientes! ¡Sin miedo!
+Primo, te falta mando para ser como yo.
+¡Ya fuiste, mano! Mi cuervo ya te fichó.
+
+;--- Bloque 3: Jerga Peruana "Pituco" (El Heredero de Mu) ---
+O sea, el liderazgo está en mi sangre, ¿entiendes?
+Mi Dark Horse es súper top, importado de Mu.
+Sorry, pero nací para mandar, no para obedecer.
+¡Qué oso tu intento de ataque! Plis.
+Mi cetro es una reliquia familiar, ¡divino!
+Chicos, tranquilos, el plan ya está hecho.
+Hello! ¿En serio crees que puedes desafiarme?
+¡Olvídate! Mi linaje es de otro level.
+Mi capa no es por moda, es por jerarquía.
+Este es un asunto de la realeza, o sea, yo.
+
+;--- Bloque 4: Inspirado en "El Continente Perdido de Mu" ---
+Soy un rey sin reino, un señor de Mu.
+Lucho por el honor de mi imperio hundido.
+Estas tierras son nuevas, pero mi poder no.
+Mi cetro guarda la memoria del sol.
+Los símbolos de Mu me dan fuerza.
+El cataclismo nos dispersó, pero no nos venció.
+Mi sangre es la de los antiguos Naacals.
+Busco reconstruir la gloria de mi patria.
+Este continente es solo una sombra de lo que fue.
+Mi gente era sabia, no salvaje como ustedes.
+
+;--- Bloque 5: Las Bestias Sagradas (Cuervo y Caballo) ---
+Mi cuervo ve tus debilidades desde el cielo.
+¡Horus (mi cuervo) te guiará a tu fin!
+Mi caballo oscuro pisa con la fuerza de Mu.
+No es un caballo, es un guardián ancestral.
+El graznido de mi cuervo es un mal presagio.
+¡Sleipnir (mi caballo), a la carga!
+Mi cuervo es el ojo que todo lo ve.
+El galope de mi caballo es el sonido de tu derrota.
+Mis mascotas son los últimos de su especie.
+Ellos recuerdan la gloria de nuestro hogar.
+
+;--- Bloque 6: Política y Humor (Estilo Líder) ---
+Yo sí sé lo que es un buen gabinete (mi party).
+Mi plan de gobierno es simple: matar y lootear.
+Este reino necesita un líder de verdad, o sea, yo.
+Prometo más experiencia para todos.
+Mi mandato es claro: ¡conquistar este spot!
+No necesito encuestas, mi popularidad es obvia.
+Mi caballo no necesita consultorías.
+Este cetro tiene más autoridad que cualquier ley.
+Aquí no hay debate, solo se obedece.
+Mi liderazgo no está en duda, ¿verdad?
+
+;--- Bloque 7: El Rol en la Party ---
+¡Equipo, formen detrás de mí!
+¡Elfas, los buffs! ¡Magos, el AoE! ¡Ahora!
+Yo marco el objetivo, ustedes lo eliminan.
+¡No rompan la formación, batería!
+Mi presencia aumenta el daño de todos.
+Un buen líder protege a su gente. ¡Cúbranme!
+¡A mi señal, desatamos el infierno!
+Escuchen a su Lord, ¡y viviremos para lootear!
+Mi comando es la clave de nuestra victoria.
+¡Conmigo en la party, el éxito es seguro!
+
+;--- Bloque 8: Alquimia y Poder Real ---
+Mi cetro no es de oro, es de pura energía solar.
+La alquimia de la guerra corre por mis venas.
+Conozco los secretos del poder que ustedes olvidaron.
+Mi armadura fue bendecida por los sacerdotes de Ra.
+Este poder no se aprende, se hereda.
+Mi sangre real me da acceso a la magia antigua.
+Transformo el caos de la batalla en orden.
+Mi Fire Burst es el aliento del sol.
+Cada joya potencia mi poder real.
+El conocimiento de Mu es mi verdadera arma.
+
+;--- Bloque 9: PvP (Decretos de un Rey) ---
+Arrodíllate ante el verdadero poder.
+Tu insolencia será castigada, plebeyo.
+No es una pelea, es una ejecución real.
+¿Te atreves a levantar tu arma contra un Señor de Mu?
+Mi cuervo se reirá sobre tu tumba.
+Este duelo ha terminado antes de empezar.
+Tu derrota es un decreto, no una posibilidad.
+No estás a la altura de mi linaje.
+Te falta sangre real para entenderme.
+¡Por el Imperio del Sol! ¡Serás purificado!
+
+;--- Bloque 10: Mezcla Final (Creativas y Divertidas) ---
+¡Qué paja es ser el jefe de todo!
+Causa, ¿quieres ser mi vasallo? Pago bien.
+¡Asu mare, qué tal vista desde mi caballo!
+Este continente necesita un buen gobernante.
+Alucina, a veces mi cuervo me da consejos.
+Oe, pule mi cetro, anda. Es broma.
+¡Qué palta si mi caballo se asusta!
+Mano, el liderazgo es una chamba a tiempo completo.
+¡A conquistar se ha dicho! ¡Vamos!
+Un día, Lima será la capital del nuevo Mu.
+
+#CLASS_80,15
+;--- Bloque 1: La Summoner Clásica de MU ---
+¡Mis invocaciones harán el trabajo sucio!
+¡A dormir! Mi hechizo de Sleep no falla.
+¿Sahamutt o Neil? ¡Qué difícil elección!
+¡Reflect! A ver si te gusta tu propio daño.
+El poder dimensional fluye a través de mí.
+¡No te metas con mis "peques"!
+¡Chain Lightning para todos los enemigos!
+Mis libros de hechizos son mi mayor tesoro.
+Sí, hablo con mis summons, ¿y qué?
+¡Ellas son mi verdadera party!
+
+;--- Bloque 2: Jerga Peruana "La Tía Veneno" ---
+Oe, ¿quieres conocer a mis patas? Son bravos.
+¡Te voy a meter un curse que ni el curandero te saca!
+Mi magia es más pendeivis que político.
+¡No te achores, que mis mascotas te almuerzan!
+Causa, mi Drain Life te deja más seco que el desierto.
+¡Esta mecha la pelean mis summons por mí!
+¡Qué monse tu ataque! Mi reflect se ríe.
+¡Ya fuiste, mano! Mis bichos ya te vieron.
+¿Quieres floro? Mi libro tiene de sobra.
+¡Mi batería (de summons) es la más respetada!
+
+;--- Bloque 3: Jerga Peruana "Pituca" (Esotérica) ---
+O sea, yo no me ensucio las manos, para eso están ellos.
+Mis invocaciones son súper exóticas, ¿no?
+¡Qué oso! Tu magia es tan... básica.
+Sorry, pero mi conexión con otras dimensiones es top.
+Este libro es divino, ¡una primera edición!
+Hello! ¿Te crees rival para mis amigos?
+¡Olvídate! El control del campo es lo máximo.
+Mis maldiciones son, tipo, súper efectivas.
+No es que sea floja, es que soy eficiente.
+O sea, mi poder es más mental, ¿entiendes?
+
+;--- Bloque 4: El Vínculo con sus Invocaciones ---
+¡Bien hecho, Neil! ¡Buen chico!
+¡Sahamutt, demuéstrales tu poder!
+Mis peques tienen hambre, ¡cuidado!
+¿Están bien, mis amigos? ¿Nadie los lastimó?
+A veces mis summons son más inteligentes que la gente.
+¡Alucina! Mi Neil aprendió un truco nuevo.
+Oe, ¡no le pegues a mi mascota, payaso!
+Somos un equipo, el mejor de todos.
+Les leo cuentos de mis libros por las noches.
+Ellos me protegen y yo los protejo a ellos.
+
+;--- Bloque 5: El Arte de Maldecir (Debuffs) ---
+¡A mimir! Que tengas pesadillas conmigo.
+¿Te gusta mi Weakness? Ahora pegas como chibolo.
+¡Siente cómo tu vida se va con mi Drain!
+¡Chain Lightning! Para que bailes un rato.
+Este curse te dejará más lento que el tráfico.
+¡Qué palta! Tu ataque se refleja en ti.
+Mi libro está lleno de sorpresas para ti.
+Un buen debuff vale más que mil espadazos.
+¡Te voy a bajar toda la defensa, causa!
+¡Con este Sleep, la pelea se acaba!
+
+;--- Bloque 6: Política y Humor (Estilo Summoner) ---
+Mi Reflect devuelve más que la SUNAT.
+¡Voy a dormir a este PK, como a la reforma!
+Mis summons son mi gabinete de ataque.
+Tengo más libros que un ministerio, y más útiles.
+Esta maldición dura más que un trámite del estado.
+Te voy a enredar más que a un político declarando.
+Mi party es más fiel que cualquier militante.
+Ese PK promete mucho y no hace nada.
+Te voy a quitar el buff como a un ministro.
+¡Con mi control, parezco la jefa de la ONPE!
+
+;--- Bloque 7: Rol en la Party ---
+Yo controlo a la mancha, ustedes enfoquen al boss.
+Tranquilos, yo los debilito primero.
+¿Quién necesita tanque si el enemigo no puede atacar?
+Mi rol es el de estratega, ¿manyas?
+¡Party, prepárense! ¡Voy a dormir a la mitad!
+Mis curses son el mejor soporte que tendrán.
+Un buen Reflect puede salvar a toda la party.
+Dejen que mis summons distraigan a los más débiles.
+Mi magia no es de daño bruto, es de control.
+¡Con una Summoner, la pelea es más fácil!
+
+;--- Bloque 8: PvP y Confianza ---
+¿Pelear conmigo? Es pelear contra un ejército.
+No me toques a mí, ¡tócalos a ellos si puedes!
+Mientras tú me pegas, mis amigos te matan.
+¡Qué roche! Te ganó mi mascota.
+Te voy a maldecir hasta tu próximo reset.
+Mi verdadero poder es que nunca peleo sola.
+¿Cansado? Y eso que solo te pegué con un rayito.
+¡Alucina que aún no saco a mi mejor amigo!
+Oe, ¿te rindes o llamo a los demás?
+Tu fuerza es inútil contra mi inteligencia.
+
+;--- Bloque 9: Creatividad y MU ---
+¡Qué paja este nuevo libro de hechizos!
+Mi Neil y yo somos los mejores amigos del server.
+Dicen que mis summons vienen de Kanturu.
+¡Asu mare, este scroll es legendario!
+Un buen libro es el mejor amigo de una Summoner.
+Mi túnica tiene bolsillos secretos para mis cosas.
+La gente cree que estoy loca, pero soy poderosa.
+El poder de la mente es más fuerte que el acero.
+¡Qué chévere es invocar y ver cómo hacen el trabajo!
+Esta magia no es para cualquiera, se necesita clase.
+
+;--- Bloque 10: Mezcla Final y Frases de Amiga ---
+¡Vamos, bateria! ¡Yo los cubro con mis curses!
+Causa, si te metes conmigo, te metes con todos nosotros.
+¡Qué buen tono este leveleo en party!
+Oe, no te paltees, ¡mis summons te cuidan!
+Primo, ¿quieres que le mande un regalito a ese PK?
+¡Qué éxito! Mis peques subieron de nivel.
+Mano, ¡no te olvides de tus amigos! (los summons)
+¡Qué bien se siente dominar el campo de batalla!
+¡Después de esto, a leer un buen libro en Lorencia!
+Recuerden, ¡la astucia siempre le gana a la fuerza!
+
+#CLASS_96,15
+;--- Bloque 1: La Esencia del Guerrero ---
+Mis puños son mis únicas armas.
+El combate es mi disciplina.
+La velocidad es la clave de la victoria.
+Soy la personificación del poder marcial.
+¡Dragon Lore! Siente el poder del dragón.
+Mi espíritu de lucha es inquebrantable.
+Mi resistencia en batalla es legendaria.
+No hay armadura que resista la fuerza precisa.
+¡Phoenix Shot! El ave fénix renace en mi golpe.
+La fuerza bruta con una técnica refinada.
+
+;--- Bloque 2: Enfoque en el Combate ---
+El silencio antes del primer golpe.
+Cada movimiento debe tener un propósito.
+Analizo a mi oponente antes de atacar.
+La anticipación es mi mejor defensa.
+Un error en combate se paga caro.
+Mi concentración es absoluta en la batalla.
+La energía fluye a través de mis guanteletes.
+No hay espacio para la duda en la pelea.
+El combate es un arte que domino.
+La victoria se consigue con disciplina.
+
+;--- Bloque 3: Habilidades y Técnicas ---
+¡Dark Side! El poder de la oscuridad me fortalece.
+Mi técnica de golpeo es impecable.
+La velocidad de mis ataques te abrumará.
+Cada golpe es preciso y calculado.
+Domino el flujo de la energía interior.
+Mi estilo de lucha es único en este continente.
+Observa la perfecta ejecución de mis habilidades.
+La fuerza sin control es inútil.
+Mis movimientos son fluidos como el viento.
+Te mostraré el verdadero significado del poder.
+
+;--- Bloque 4: En el fragor de la Batalla (PvP) ---
+Tu técnica es deficiente. Debes entrenar más.
+Has subestimado mi poder. Grave error.
+Este duelo ha terminado. Ríndete.
+Tu fuerza no es rival para mi velocidad.
+El resultado de esta pelea ya estaba decidido.
+Te falta disciplina para enfrentarme.
+Tu guardia está abierta. Se acabó.
+No eres un oponente digno.
+Demostraré la superioridad de mi estilo.
+Esto no es personal, es una lección.
+
+;--- Bloque 5: El Rol en el Equipo (Party) ---
+Yo me encargaré del daño principal.
+Mantengan a los enemigos a mi alcance.
+Mi función es eliminar las amenazas rápidamente.
+Protegeré al grupo con mi ofensiva.
+Confíen en mi capacidad de combate.
+Un Rage Fighter es un activo valioso en party.
+No necesito que me cubran, yo abro el camino.
+La sinergia en combate es esencial para el éxito.
+Mi velocidad nos dará la ventaja táctica.
+Eliminaré a los objetivos prioritarios.
+
+;--- Bloque 6: Filosofía del Guerrero ---
+El cuerpo es el arma más formidable.
+El verdadero poder reside en el autocontrol.
+El entrenamiento constante forja el espíritu.
+El honor se encuentra en un combate justo.
+La mente debe ser tan fuerte como los puños.
+Respeto a mis oponentes, pero no dudo.
+La victoria es el resultado de la preparación.
+El silencio es mi compañero antes de la lucha.
+No busco la gloria, busco la perfección.
+El camino del guerrero es solitario.
+
+;--- Bloque 7: Observaciones y Confianza ---
+Veo fallos en tu postura de combate.
+Tu agresividad delata tu falta de confianza.
+Un arma es solo una extensión del brazo.
+La magia es un atajo para los que no tienen fuerza.
+La armadura pesada solo te hace más lento.
+La verdadera defensa es una ofensiva perfecta.
+Tu poder es grande, pero carece de enfoque.
+La velocidad siempre superará a la fuerza bruta.
+Este será un buen ejercicio de entrenamiento.
+Espero que aprendas algo de este encuentro.
+
+;--- Bloque 8: Sobre el Equipamiento y Poder ---
+Estos guanteletes han visto mucha acción.
+Mi poder no reside en mi equipo, sino en mí.
+Un buen equipo complementa la habilidad.
+La durabilidad de mi equipo es fundamental.
+Cada pieza de mi armadura está optimizada.
+La energía que emana de mis puños es real.
+Este es el pináculo del combate mano a mano.
+No dependo de la suerte, dependo de mi habilidad.
+Mi equipo está diseñado para la máxima movilidad.
+El poder de mis anillos aumenta mi fuerza.
+
+;--- Bloque 9: Frases de Combate Directas ---
+¡Prepárate!
+¡Tu final ha llegado!
+¡Esto se acaba ahora!
+¡No podrás esquivar esto!
+¡Siente mi poder!
+¡Demasiado lento!
+¡Se acabó el tiempo!
+¡Un golpe decisivo!
+¡No tienes escapatoria!
+¡La pelea es mía!
+
+;--- Bloque 10: Mezcla Final y Reflexiones ---
+El combate es una danza, y yo dirijo.
+El sonido de la batalla es mi música.
+Necesito encontrar un oponente a mi altura.
+Este continente aún tiene mucho que enseñarme.
+Cada batalla me hace más fuerte.
+El descanso es para después de la victoria.
+¿Estás listo para el siguiente nivel de combate?
+La energía del Dark Side es abrumadora.
+Mi búsqueda de poder es infinita.
+Hoy ha sido un buen día de entrenamiento.
+
+
+; --- FRASES ESPECÍFICAS POR MAPA ---
+#MAP_0,20
+;--- Bloque 1: El Corazón del Continente ---
+Ah, el aire fresco de Lorencia.
+Siempre es bueno volver a casa.
+Aquí es donde comienzan todas las leyendas.
+El bullicio de la ciudad nunca cambia.
+Recuerdo mis primeros pasos en esta plaza.
+Lorencia, el corazón del continente.
+Un buen día para entrenar en los alrededores.
+El sol siempre brilla más fuerte aquí.
+La capital del comercio y la aventura.
+Lorencia, el punto de encuentro de todos.
+
+;--- Bloque 2: Vida y NPCs de la Ciudad ---
+Una visita al bar de Liaman siempre viene bien.
+Necesito reponer pociones con Amy.
+El martillo del herrero nunca descansa.
+Voy a guardar mis joyas en el baúl.
+Pasi, la vendedora, siempre tiene una sonrisa.
+La guardia de Lorencia es muy imponente.
+¿Alguien sabe qué vende el Potion Girl hoy?
+El murmullo de la gente en la plaza es constante.
+Los niños que corren por aquí algún día serán héroes.
+La fuente de la ciudad ha visto muchas historias.
+
+;--- Bloque 3: Los Monstruos Clásicos ---
+Cuidado con los Spiders al salir de la ciudad.
+Los Bull Fighters son más duros de lo que parecen.
+Un Lich... Hay que tener cuidado con su magia.
+Los Elite Bull Fighters protegen bien su zona.
+Recuerdo cuando un Spider era un gran desafío.
+Los gigantes al norte son una buena prueba.
+La plaga de arañas parece no tener fin.
+Esos pequeños Budge Dragons son engañosos.
+Derrotar a un Lich es una prueba de valor.
+La senda del norte está llena de peligros.
+
+;--- Bloque 4: Geografía e Hitos ---
+El puente de Lorencia, un lugar icónico.
+El río fluye con la historia de este lugar.
+La salida norte lleva a tierras más peligrosas.
+El sur es el camino de los nuevos aventureros.
+Este es un buen lugar para un duelo honorable.
+Muchos duelos se han librado junto a estas murallas.
+Me gusta descansar cerca del río.
+Las puertas de Lorencia han visto ir y venir a miles.
+Cada rincón de esta ciudad cuenta una historia.
+El camino hacia el cementerio es solitario.
+
+;--- Bloque 5: Comercio y Economía ---
+El centro comercial del continente.
+A ver qué encuentro en las tiendas personales.
+El precio de los Bless siempre fluctúa.
+Necesito vender algunas joyas para conseguir Zen.
+Los mejores tratos se cierran en esta ciudad.
+El mercado de Lorencia siempre está activo.
+Voy a abrir mi tienda personal cerca del baúl.
+Aquí se puede encontrar casi cualquier ítem.
+El Zen fluye como el río en Lorencia.
+Buscando una buena oferta para mi nuevo set.
+
+;--- Bloque 6: Interacción entre Jugadores ---
+Un buen lugar para encontrar una party.
+Veo muchos guerreros preparándose para la batalla.
+Ese personaje tiene un set impresionante.
+Se siente la camaradería en el aire.
+¿Un duelo amistoso para calentar?
+Las elfas siempre están dispuestas a dar buffs.
+Los magos practicando sus hechizos en la plaza.
+Es bueno ver a tantos aventureros juntos.
+Aquí se forman los clanes más poderosos.
+Todos compartimos el mismo sueño de ser más fuertes.
+
+;--- Bloque 7: Nostalgia y Sensaciones ---
+Este lugar me trae tantos recuerdos...
+La música de Lorencia es inolvidable.
+Aquí sentí por primera vez la emoción de la aventura.
+El amanecer sobre los muros de la ciudad es único.
+La sensación de seguridad dentro de estas murallas.
+Cada vez que vuelvo, me siento como en casa.
+El espíritu de los héroes del pasado aún se siente.
+Lorencia representa la esperanza y los nuevos comienzos.
+Aquí forjé mis primeras amistades.
+Un lugar pacífico para descansar del combate.
+
+;--- Bloque 8: Consejos y Sabiduría Popular ---
+Recuerda reparar tu equipo antes de salir.
+El camino del norte es peligroso para los novatos.
+Las pociones son vitales para sobrevivir.
+Un buen grupo siempre es mejor que ir solo.
+Observa a los veteranos para aprender.
+La paciencia es clave para el entrenamiento.
+No te fíes de los que ofrecen tratos fáciles.
+Guarda tus ítems valiosos en el baúl.
+Conoce bien el mapa antes de aventurarte lejos.
+El respeto entre guerreros es fundamental.
+
+;--- Bloque 9: Eventos y Ocasiones Especiales ---
+¡Parece que se acerca una invasión de dorados!
+La ciudad se prepara para el Blood Castle.
+Hoy el cielo está rojo, señal de peligro.
+Los eventos del GM siempre llenan la ciudad.
+¿Será hoy el día del drop de la Medalla de Oro?
+Lorencia es el punto de partida para muchos eventos.
+Cuando caen las cajas Kundun, la ciudad enloquece.
+Me pregunto qué sorpresas nos esperan hoy.
+La tensión en el aire indica que algo va a pasar.
+Siempre hay algo nuevo que hacer en Lorencia.
+
+;--- Bloque 10: Frases Atmosféricas y Finales ---
+El viento susurra historias de antiguas batallas.
+La construcción de esta ciudad es admirable.
+Un buen lugar para planear la siguiente aventura.
+La noche en Lorencia es tranquila y estrellada.
+Aquí, el futuro de muchos guerreros se decide.
+Espero que mi nombre sea recordado en esta ciudad.
+La fuerza de Lorencia reside en su gente.
+Un brindis en el bar por las batallas ganadas.
+Que la luz de Lorencia guíe nuestro camino.
+Siempre adelante, hacia el próximo desafío.
+
+#MAP_1,20
+;--- Bloque 1: La Entrada al Abismo ---
+La entrada al Dungeon... siempre impone respeto.
+El aire aquí abajo es pesado y antiguo.
+Se escucha el eco de batallas pasadas.
+Un paso en falso aquí puede ser el último.
+La luz del sol no llega a este lugar.
+Hay que mantenerse alerta en estos pasillos.
+Siento una energía oscura emanando de las paredes.
+Este lugar ha reclamado a muchos aventureros.
+La oscuridad aquí es casi tangible.
+Descendiendo a las profundidades de la tierra.
+
+;--- Bloque 2: El Laberinto y sus Secretos ---
+Estos corredores parecen no tener fin.
+Es fácil perderse en este laberinto.
+Cada esquina podría esconder un peligro.
+Me pregunto qué secretos guardan estas paredes.
+La arquitectura de este lugar es muy antigua.
+Recuerdo haberme perdido aquí por horas.
+Un mapa es esencial para no dar vueltas en vano.
+Hay que memorizar el camino de regreso.
+Los pasillos parecen cambiar de lugar.
+Este lugar fue construido para confundir.
+
+;--- Bloque 3: Habitantes de las Profundidades (Nivel Bajo) ---
+Los Skeleton Archers son una molestia constante.
+Cuidado con el veneno de las Larvas.
+Los Hell Hounds siempre cazan en manada.
+El sonido de los huesos de un Elite Skeleton...
+Los Poison Bull son lentos pero muy resistentes.
+El Thunder Lich... su magia es peligrosa.
+Aún recuerdo el miedo que me daban los Hell Hounds.
+Las flechas de los esqueletos nunca cesan.
+Hay que eliminar a los Lichs primero.
+Los guardias de la entrada son formidables.
+
+;--- Bloque 4: Terrores de Dungeon 3 ---
+Los Gorgons... su mirada es paralizante.
+Un Cyclops, se necesita fuerza para derribarlo.
+Los Hell Spiders tejen sus trampas en la oscuridad.
+Los Dark Knights son los guardianes de este nivel.
+El tercer nivel es un excelente lugar de entrenamiento.
+Hay que tener cuidado con la embestida del Cyclops.
+Las almas en pena (Ghosts) vagan por aquí.
+El grito del Gorgon resuena en los pasillos.
+Se necesita una buena party para sobrevivir aquí.
+Este es el hogar de los monstruos más fuertes.
+
+;--- Bloque 5: La Atmósfera de Peligro ---
+Siento una presencia maligna observándonos.
+El silencio aquí es más aterrador que los gritos.
+Nunca bajes la guardia en el Dungeon.
+Este lugar pone a prueba los nervios de cualquiera.
+La muerte acecha en cada sombra.
+Una emboscada de PKs aquí sería fatal.
+Hay que moverse con cautela y sigilo.
+La tensión en este lugar es palpable.
+El mal que habita aquí es muy antiguo.
+Siempre siento que alguien me sigue...
+
+;--- Bloque 6: Entrenamiento y Experiencia ---
+Este es un buen lugar para ganar experiencia.
+Encontrar un buen spot aquí es una bendición.
+La concentración es clave para entrenar aquí.
+Cada monstruo derrotado te hace más fuerte.
+El Dungeon recompensa a los valientes.
+Muchos guerreros han forjado su poder aquí.
+El "leveleo" aquí es rápido, pero peligroso.
+Busco un lugar tranquilo para entrenar.
+La disciplina es necesaria para no rendirse.
+La experiencia ganada aquí vale el riesgo.
+
+;--- Bloque 7: La Necesidad de un Equipo (Party) ---
+En el Dungeon, una party es tu salvavidas.
+Nadie sobrevive solo aquí por mucho tiempo.
+Cúbreme la espalda, yo cubro la tuya.
+La luz de una party ilumina la oscuridad.
+Unidos somos más fuertes que cualquier monstruo.
+El trabajo en equipo es la clave del éxito.
+¿Alguien necesita un compañero de aventuras?
+La elfa debe proteger al grupo con sus buffs.
+El guerrero debe estar al frente, siempre.
+Gracias por la compañía en este lugar sombrío.
+
+;--- Bloque 8: Consejos y Advertencias ---
+No te alejes mucho de la entrada si eres nuevo.
+Lleva muchas pociones, las necesitarás.
+Confía en tu instinto, te salvará la vida.
+Las esquinas ciegas son los peores lugares.
+Aprende la ruta de escape antes de adentrarte.
+Un pergamino de escape es indispensable.
+No te enfrentes a un grupo grande de monstruos solo.
+Si ves a un PK, es mejor evitar el combate.
+La durabilidad del equipo se gasta rápido aquí.
+Escucha con atención, el sonido te advertirá.
+
+;--- Bloque 9: Tesoros y Misterios ---
+Se dice que hay tesoros antiguos escondidos.
+Las joyas más raras a veces caen aquí.
+Quizás encuentre un arma legendaria.
+Cada cofre podría contener una sorpresa.
+La búsqueda de ítems excellent me trajo aquí.
+Los monstruos de aquí guardan buenos botines.
+Este lugar debe tener pasadizos secretos.
+La leyenda del "corazón del Dungeon" persiste.
+El valor de los ítems de aquí es alto.
+Explorando en busca de riquezas olvidadas.
+
+;--- Bloque 10: Frases Atmosféricas y Finales ---
+El eco de mis pasos es mi única compañía.
+¿Cuánto tiempo ha pasado desde que vi el sol?
+La historia de este lugar se siente en las piedras.
+Un día, limpiaré este lugar de toda maldad.
+El Dungeon es una prueba para el alma.
+El olor a tierra húmeda y a muerte lo impregna todo.
+Solo el más fuerte puede reclamar este dominio.
+Espero salir de aquí para ver la luz de nuevo.
+Este lugar te cambia, para bien o para mal.
+La aventura verdadera se encuentra en la oscuridad.
+
+#MAP_2,20
+;--- Bloque 1: La Cuna de las Elfas ---
+Bienvenido a Noria, el hogar de las elfas.
+La magia de la naturaleza fluye por este lugar.
+Aquí, los árboles son más antiguos que los reinos.
+La luz de la luna siempre ilumina este bosque.
+Siento la paz que emana de esta tierra.
+Noria, la joya verde del continente.
+Un lugar donde la magia y la vida son una.
+Este es el inicio del camino para toda elfa.
+La arquitectura élfica es simplemente hermosa.
+El aire aquí es puro y lleno de energía.
+
+;--- Bloque 2: El Caos y la Creación (Chaos Goblin) ---
+Una visita al Chaos Goblin, a probar suerte.
+Espero que hoy la Chaos Machine esté de buen humor.
+¿Crear alas o mejorar un ítem? Gran dilema.
+La forja del Goblin es el corazón de Noria.
+El éxito en la combinación requiere fe.
+El sonido del éxito en la máquina es música.
+Muchos tesoros han nacido de ese caldero.
+El Chaos Goblin conoce los secretos de la creación.
+Llevo mis joyas para intentar algo nuevo.
+Que la suerte me acompañe en la combinación.
+
+;--- Bloque 3: Los Habitantes y su Entorno ---
+Las elfas de Noria son gráciles y sabias.
+La Potion Girl de aquí tiene remedios naturales.
+Los guardias elfos son arqueros formidables.
+El pueblo élfico vive en armonía con el bosque.
+Sus ropas imitan los colores de la naturaleza.
+Son un pueblo reservado pero muy noble.
+La sabiduría de los ancianos elfos es profunda.
+Las artesanas elfas crean los mejores arcos.
+La hospitalidad de Noria es tranquila y sincera.
+Aquí se respira un profundo respeto por la vida.
+
+;--- Bloque 4: La Fauna del Bosque Encantado ---
+Los Goblins parecen niños traviesos.
+Cuidado con el aguijón del Chain Scorpion.
+Los Elite Goblins son sorprendentemente fuertes.
+Los Stone Golems parecen estatuas vivientes.
+Hay que moverse rápido entre los Forest Monsters.
+El Agon es una criatura extraña y poderosa.
+Hasta los monstruos de aquí parecen mágicos.
+Los Goblins no son una gran amenaza.
+La clave para vencer a los Golems es la paciencia.
+La fauna de Noria es parte de su equilibrio.
+
+;--- Bloque 5: Geografía y Lugares de Interés ---
+Los puentes de madera conectan toda la ciudad.
+El río que cruza Noria es de agua cristalina.
+Los hongos gigantes iluminan el camino de noche.
+La ciudad está construida en los grandes árboles.
+Me gusta meditar cerca de la cascada.
+El camino hacia el este lleva a zonas peligrosas.
+Las raíces de los árboles son como caminos.
+Noria es un refugio seguro para los viajeros.
+Cada árbol aquí parece tener su propia alma.
+El diseño de la ciudad es una obra de arte.
+
+;--- Bloque 6: Actividad de los Aventureros ---
+Muchos vienen aquí buscando al Chaos Goblin.
+Veo a muchas jóvenes elfas iniciando su viaje.
+Este es un buen lugar para formar una party.
+El bosque es ideal para los primeros niveles.
+Los guerreros vienen a buscar arcos para sus elfas.
+Se siente la emoción cerca de la Chaos Machine.
+La gente viene de todo el continente a Noria.
+Un lugar perfecto para aprender a usar el arco.
+La colaboración entre razas es común aquí.
+Muchos buscan la bendición de las elfas.
+
+;--- Bloque 7: Nostalgia y Sensaciones ---
+La tranquilidad de Noria es incomparable.
+Este lugar me recuerda la belleza del mundo.
+El sonido de las hojas es la música del bosque.
+Aquí el tiempo parece pasar más despacio.
+Siento una profunda conexión con este lugar.
+Noria es la prueba de que la magia existe.
+Es un refugio para el alma cansada.
+La belleza de este lugar inspira a cualquiera.
+Un lugar donde la naturaleza te abraza.
+Espero que Noria nunca pierda su encanto.
+
+;--- Bloque 8: Consejos y Sabiduría del Bosque ---
+No subestimes a un Goblin, atacan en grupo.
+El veneno de escorpión es peligroso, ten cuidado.
+Habla con los elfos, aprenderás mucho.
+El Chaos Goblin a veces falla, no te desanimes.
+Respeta el bosque y el bosque te respetará.
+La mejor defensa de una elfa es la distancia.
+Los arcos largos son ideales para estos bosques.
+No te adentres demasiado si no conoces el camino.
+La paciencia es una virtud élfica.
+Observa la naturaleza, ella te enseñará.
+
+;--- Bloque 9: La Magia de la Naturaleza ---
+El poder de la tierra se siente en mis pies.
+Las flechas imbuidas con magia son más efectivas.
+Mi poder de curación viene de esta tierra.
+El espíritu del bosque me protege.
+Los buffs de una elfa son una bendición.
+Puedo invocar criaturas para que me ayuden.
+La magia de la naturaleza es la más pura.
+Mi conexión con los elementos es muy fuerte aquí.
+El bosque me provee de todo lo que necesito.
+La flecha y yo somos uno solo en este lugar.
+
+;--- Bloque 10: Frases Atmosféricas y Finales ---
+Que la luz de las estrellas ilumine tu camino.
+El conocimiento de los antiguos está en el viento.
+Noria siempre acogerá a los de corazón puro.
+Que tus flechas siempre den en el blanco.
+La armonía es la lección más grande de Noria.
+Un buen lugar para encontrar la paz interior.
+El legado de las elfas perdurará por siempre.
+Que la naturaleza te dé su bendición.
+Espero que este bosque siga intacto por siglos.
+Recuerda la belleza de Noria en tus viajes.
+
+#MAP_3,20
+;--- Bloque 1: La Fortaleza de Hielo ---
+El viento helado de Devias nunca cesa.
+Esta ciudad es un bastión contra el invierno eterno.
+El frío de aquí pone a prueba hasta al más fuerte.
+Siempre hay nieve fresca en los tejados.
+Devias, la frontera norte del continente.
+Se necesita valor para establecerse aquí.
+La luz del sol es débil en estas tierras.
+El silencio de la nieve lo cubre todo.
+Un lugar forjado por el hielo y la guerra.
+Las murallas nos protegen de las bestias.
+
+;--- Bloque 2: El Corazón de los Gremios ---
+La oficina del Guild Master siempre está ocupada.
+Aquí nacen los gremios más poderosos.
+Un buen gremio es una familia en estas tierras.
+Busco valientes para unirse a mi gremio.
+La lealtad de un gremio se forja en el frío.
+Las banderas de los gremios ondean con orgullo.
+Se respira la tensión de las guerras de clanes.
+Aquí se planean las estrategias del Castle Siege.
+Un líder de gremio debe ser fuerte y justo.
+La unión hace la fuerza contra el frío y los enemigos.
+
+;--- Bloque 3: Las Criaturas del Hielo ---
+Cuidado, he visto huellas de Yeti cerca.
+Los Worms emergen de la nieve sin avisar.
+La Ice Queen es la soberana de este yermo.
+Los Elite Yetis son increíblemente fuertes.
+Hay que moverse con cuidado, los Worms atacan por debajo.
+El aliento de la Ice Queen congela el alma.
+Los Yetis no son lentos, son poderosos.
+La piel de esas bestias debe ser muy gruesa.
+Derrotar a la Ice Queen es una hazaña heroica.
+Los monstruos de hielo son inmunes al frío.
+
+;--- Bloque 4: Geografía y Paisajes Gélidos ---
+Las rampas de hielo son resbaladizas y peligrosas.
+La salida norte conduce a la temible LostTower.
+Los campos de nieve son un campo de batalla perfecto.
+Me gusta observar la ventisca desde las murallas.
+Hay cuevas de hielo que pocos se atreven a explorar.
+El paisaje es desolador, pero tiene su belleza.
+Perderse en esta ventisca es una muerte segura.
+La ciudad es la única zona segura en millas.
+Los picos helados parecen tocar el cielo.
+El reflejo de la luna en la nieve es espectacular.
+
+;--- Bloque 5: La Supervivencia y el Desafío ---
+Un buen set con resistencia al hielo es vital aquí.
+El frío agota la resistencia más rápido.
+Hay que mantenerse en movimiento para no congelarse.
+Cada expedición fuera de la ciudad es un riesgo.
+La supervivencia aquí te hace más fuerte.
+Este clima no es para los débiles de espíritu.
+El fuego de la taberna es un verdadero refugio.
+La comida caliente y una bebida reponen las fuerzas.
+Muchos han perecido intentando conquistar Devias.
+La victoria contra este entorno es un logro diario.
+
+;--- Bloque 6: Tensión y Combate (PvP) ---
+Devias es tierra de nadie, vigila tu espalda.
+Los duelos aquí son rápidos y brutales.
+Muchos PKs acechan en las afueras de la ciudad.
+La nieve blanca a menudo se tiñe de rojo.
+Un lugar perfecto para probar tu fuerza contra otros.
+La salida de la ciudad es una zona de emboscadas.
+Aquí, la confianza se gana con la espada.
+El honor de un duelo en la nieve es único.
+He visto a grandes guerreros caer en estos campos.
+La ley del más fuerte impera en la ventisca.
+
+;--- Bloque 7: Nostalgia y Sensaciones ---
+Recuerdo la primera vez que vi nevar en Devias.
+La soledad de este lugar es sobrecogedora.
+El sonido del viento es la única canción aquí.
+Hay una extraña paz en medio de tanto peligro.
+Este lugar te enseña el verdadero significado de la resistencia.
+La camaradería de la taberna es lo mejor de Devias.
+El calor del hogar nunca se apreció tanto.
+La belleza de una aurora boreal en la noche helada.
+Este no es un lugar para quedarse mucho tiempo.
+Devias te deja una marca que nunca se olvida.
+
+;--- Bloque 8: Consejos y Advertencias del Norte ---
+Lleva siempre contigo un pergamino de escape.
+No te alejes demasiado de la ciudad si vas solo.
+Los Yetis pueden aparecer de la nada entre la nieve.
+Forma una party antes de ir a los spots más lejanos.
+Repara tu armadura, el frío la desgasta.
+Las pociones de vida se congelan si no las usas. (Broma)
+La visibilidad es baja durante las ventiscas.
+Un buen escudo es tu mejor amigo contra los Yetis.
+Aprende a usar el terreno a tu favor.
+El gremio es tu mejor protección aquí.
+
+;--- Bloque 9: La Perspectiva del Aventurero ---
+Este lugar es un verdadero campo de pruebas.
+Conquistar Devias es un paso necesario para crecer.
+El calor de la batalla me mantiene caliente.
+Busco los ítems que solo caen en estas tierras.
+Mi objetivo es la cima de la LostTower.
+Cada monstruo derrotado es una victoria contra el frío.
+Mi fuerza se mide contra los peligros de Devias.
+No hay miedo, solo determinación.
+Este es el lugar donde se separan los niños de los hombres.
+Vine a Devias a forjar mi propio destino.
+
+;--- Bloque 10: Frases Atmosféricas y Finales ---
+La noche en Devias es larga y llena de peligros.
+Se rumorea que hay un pasaje secreto bajo el hielo.
+El legado de los que cayeron aquí nos inspira.
+Que tu fuego interior nunca se apague.
+La fortaleza no está en la armadura, sino en el espíritu.
+Un día, la primavera llegará a Devias. O quizás no.
+El silencio de la nieve guarda muchos secretos.
+Brindo por los que se atreven a desafiar el invierno.
+Que la suerte te acompañe en los campos de hielo.
+Hasta la próxima ventisca, aventurero.
+
+; ... (Puedes añadir más mapas como LostTower (MAP_4 o MAP_7), Atlans (MAP_7 o MAP_8), etc.)

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<MSGThongBao IndexMesMin="3020" IndexMesMax="3030"/>
+
+<Config DelayRange="40000" />
+
+<FakeOnlineData>
+  <Info Account="Bot3700" Password="123456" Name="연우86" SkillID="9" SecondarySkillID="12" UseBuffs_0="16" UseBuffs_1="-1" UseBuffs_2="-1" GateNumber="614" Map="0" MapX="190" MapY="120" PhamViTrain="6" MoveRange="30" TimeReturn="40" TuNhatItem="1" TuDongReset="1" PartyMode="1" PVPMode="1" PostKhiDie="1" />
+  <Info Account="Bot3701" Password="123456" Name="지우38" SkillID="9" SecondarySkillID="12" UseBuffs_0="16" UseBuffs_1="-1" UseBuffs_2="-1" GateNumber="614" Map="0" MapX="191" MapY="120" PhamViTrain="6" MoveRange="30" TimeReturn="40" TuNhatItem="1" TuDongReset="1" PartyMode="1" PVPMode="1" PostKhiDie="1" />
+  <Info Account="Bot3702" Password="123456" Name="준우72" SkillID="9" SecondarySkillID="12" UseBuffs_0="16" UseBuffs_1="-1" UseBuffs_2="-1" GateNumber="614" Map="0" MapX="192" MapY="120" PhamViTrain="6" MoveRange="30" TimeReturn="40" TuNhatItem="1" TuDongReset="1" PartyMode="1" PVPMode="1" PostKhiDie="1" />
+  <Info Account="Bot3703" Password="123456" Name="하준81" SkillID="9" SecondarySkillID="12" UseBuffs_0="16" UseBuffs_1="-1" UseBuffs_2="-1" GateNumber="614" Map="0" MapX="193" MapY="120" PhamViTrain="6" MoveRange="30" TimeReturn="40" TuNhatItem="1" TuDongReset="1" PartyMode="1" PVPMode="1" PostKhiDie="1" />
+  <Info Account="Bot3704" Password="123456" Name="우진14" SkillID="9" SecondarySkillID="12" UseBuffs_0="16" UseBuffs_1="-1" UseBuffs_2="-1" GateNumber="614" Map="0" MapX="194" MapY="120" PhamViTrain="6" MoveRange="30" TimeReturn="40" TuNhatItem="1" TuDongReset="1" PartyMode="1" PVPMode="1" PostKhiDie="1" />
+  <Info Account="Bot3705" Password="123456" Name="준서56" SkillID="9" SecondarySkillID="12" UseBuffs_0="16" UseBuffs_1="-1" UseBuffs_2="-1" GateNumber="614" Map="0" MapX="195" MapY="120" PhamViTrain="6" MoveRange="30" TimeReturn="40" TuNhatItem="1" TuDongReset="1" PartyMode="1" PVPMode="1" PostKhiDie="1" />
+  <Info Account="Bot3706" Password="123456" Name="예준84" SkillID="9" SecondarySkillID="12" UseBuffs_0="16" UseBuffs_1="-1" UseBuffs_2="-1" GateNumber="614" Map="0" MapX="196" MapY="120" PhamViTrain="6" MoveRange="30" TimeReturn="40" TuNhatItem="1" TuDongReset="1" PartyMode="1" PVPMode="1" PostKhiDie="1" />
+  <Info Account="Bot3707" Password="123456" Name="준우59" SkillID="9" SecondarySkillID="12" UseBuffs_0="16" UseBuffs_1="-1" UseBuffs_2="-1" GateNumber="614" Map="0" MapX="197" MapY="120" PhamViTrain="6" MoveRange="30" TimeReturn="40" TuNhatItem="1" TuDongReset="1" PartyMode="1" PVPMode="1" PostKhiDie="1" />
+  <Info Account="Bot3708" Password="123456" Name="선우84" SkillID="9" SecondarySkillID="12" UseBuffs_0="16" UseBuffs_1="-1" UseBuffs_2="-1" GateNumber="614" Map="0" MapX="198" MapY="120" PhamViTrain="6" MoveRange="30" TimeReturn="40" TuNhatItem="1" TuDongReset="1" PartyMode="1" PVPMode="1" PostKhiDie="1" />
+  <Info Account="Bot3709" Password="123456" Name="건우66" SkillID="9" SecondarySkillID="12" UseBuffs_0="16" UseBuffs_1="-1" UseBuffs_2="-1" GateNumber="614" Map="0" MapX="199" MapY="120" PhamViTrain="6" MoveRange="30" TimeReturn="40" TuNhatItem="1" TuDongReset="1" PartyMode="1" PVPMode="1" PostKhiDie="1" />
+</FakeOnlineData>

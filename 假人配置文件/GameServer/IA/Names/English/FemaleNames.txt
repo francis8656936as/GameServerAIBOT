@@ -1,0 +1,33 @@
+; English Female Names
+; One name per line
+
+Emma
+Lily
+Lucy
+Grace
+Chloe
+Alice
+Amy
+Ruby
+Rose
+Kate
+Anna
+Sarah
+Jane
+Mary
+Ella
+Mia
+Zoe
+Leah
+Maya
+Jade
+Ava
+Isla
+Skye
+Eva
+Beth
+Sara
+Nora
+Ivy
+Eden
+Lola

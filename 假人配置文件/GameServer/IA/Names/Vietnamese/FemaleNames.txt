@@ -1,0 +1,34 @@
+; Chinese Female Names (Pinyin)
+; One name per line
+
+Linh
+Hương
+Hằng
+Trang
+Ngọc
+Hạnh
+Thảo
+Huyền
+Phương
+Quỳnh
+Thư
+Mai
+Tú
+Chi
+Lan
+Anh
+Hà
+Thu
+Hoa
+Tâm
+Diệu
+Vy
+Yến
+Uyên
+Tuyết
+Trâm
+Vân
+Thanh
+Châu
+Bích
+Dung

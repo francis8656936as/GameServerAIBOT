@@ -1,0 +1,30 @@
+; Spanish Male Names
+; One name per line
+; Lines starting with ; or # are comments
+
+Luca
+Marco
+Paolo
+Mario
+Carlo
+Bruno
+Piero
+Dino
+Enzo
+Rico
+Vito
+Renzo
+Guido
+Dante
+Fabio
+Rocco
+Tito
+Aldo
+Nino
+Gino
+Remo
+Ivano
+Mirko
+Lauro
+Elio
+Mino
